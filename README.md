@@ -8,6 +8,8 @@
 curl -fsSL https://raw.githubusercontent.com/huia711/hostmap/main/install.sh | sh
 ```
 
+精简的 Alpine 镜像先执行 `apk add curl`（busybox 的 wget 走不了沙盒代理的 https）；缺 python3 时安装脚本会自己装。
+
 装好后，沙盒里的浏览器直接打开源站地址即可，不用加启动参数。安装输出会列出每个站的入口地址。
 
 ## 每道题开始前（可选）
