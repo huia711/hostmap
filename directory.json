@@ -1,11 +1,11 @@
 {
- "built": "2026-12-06 13:50:07",
+ "built": "2026-12-06 16:59:43",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
     "gitlab"
    ],
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "gitlab"
@@ -431,7 +431,7 @@
    "cookie_prefixes": [
     "gitlab"
    ],
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -598,7 +598,7 @@
    "cookie_prefixes": [
     "gitlab"
    ],
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "gitlab"
@@ -1874,7 +1874,7 @@
    "cookie_prefixes": [
     "gitlab"
    ],
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "gitlab"
@@ -2210,7 +2210,7 @@
   },
   "gitlab": {
    "entry": "https://www.gitlab.com/",
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "gitlab.com",
     "www.gitlab.com",
