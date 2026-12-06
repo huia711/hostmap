@@ -6,7 +6,9 @@ evaluation sandbox. Standard library only (Python 3.8+), run as root.
                                                point the source hosts at a relay on 127.0.0.1:80/443, trust the root
     python3 hostmap.py round --episode E [--scope S] [--flags SITE=a.b ...]
                                                the round the relay adds to every request (pages never see it); the
-                                               same as GET http://127.0.0.1/__hostmap/round?episode=E&scope=S
+                                               same as GET http://127.0.0.1/__hostmap/round?episode=E&scope=S.
+                                               Optional: without it the sandbox keeps one episode of its own
+                                               (box-<random>, see status), enough for plain browsing.
     python3 hostmap.py check                   each site's entry page through the relay
     python3 hostmap.py status / down
 
@@ -157,6 +159,12 @@ def fetch_directory(url: str) -> dict:
     return json.loads(WITH_PROXY.open(req, timeout=30).read())
 
 
+def default_round() -> dict:
+    """Without a round call, this sandbox still gets its own episode (box-<random>): what someone browses here (a
+    login, a favourite, a cart) stays apart from every other sandbox, and survives until a round is set."""
+    return {"episode": "box-" + os.urandom(4).hex(), "scope": "", "flags": {}}
+
+
 def cmd_up(a) -> None:
     if os.geteuid() != 0:
         raise SystemExit("run as root (writes /etc/hosts and the system CA bundle)")
@@ -168,7 +176,7 @@ def cmd_up(a) -> None:
     made = minica.ensure(keys, hosts)
     old = load() if cfg_path().exists() else {}
     cfg = {"built": d.get("built"), "directory": url if not os.path.exists(url) else "", "directory_built": d.get("built"),
-           "hosts": d["hosts"], "sites": d["sites"], "covered": hosts, "round": old.get("round") or {},
+           "hosts": d["hosts"], "sites": d["sites"], "covered": hosts, "round": old.get("round") or default_round(),
            "log": old.get("log", "errors"), "cert": made["cert"], "key": made["key"], "spki": made["spki"],
            "log_file": str(HERE / "relay.jsonl")}
     save(cfg)
