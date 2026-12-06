@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06 10:04:55",
+ "built": "2026-12-06 10:10:59",
  "hosts": {
   "accounts.douban.com": {
    "cookie_prefixes": [
@@ -1861,6 +1861,15 @@
    "rewrites": [],
    "slug": "scs"
   },
+  "www.stats.gov.cn": {
+   "cookie_prefixes": [
+    "statsgov"
+   ],
+   "gw": "http://nexus-e25fc94c859548b58f0a0472455c44a1.36725.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "statsgov"
+  },
   "www.tianyancha.com": {
    "cookie_prefixes": [
     "tianyancha"
@@ -2188,6 +2197,13 @@
     "bm.scs.gov.cn",
     "subb.scs.gov.cn",
     "dl.scs.gov.cn"
+   ]
+  },
+  "statsgov": {
+   "entry": "https://www.stats.gov.cn/",
+   "gw": "http://nexus-e25fc94c859548b58f0a0472455c44a1.36725.hyrl-sandbox.prod.woa.com:18888",
+   "hosts": [
+    "www.stats.gov.cn"
    ]
   },
   "ths": {
