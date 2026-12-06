@@ -55,6 +55,35 @@ def plan(entry: dict, path: str) -> tuple[str, str | None]:
     return path, alt
 
 
+#: second-level labels under a two-letter country code (www.stats.gov.cn -> stats.gov.cn, not gov.cn)
+SLD = {"com", "gov", "org", "net", "edu", "ac", "co"}
+COOKIE_DOMAIN = re.compile(r";\s*domain=[^;]*", re.I)
+
+
+def base_domain(host: str) -> str:
+    parts = host.split(".")
+    if len(parts) >= 3 and len(parts[-1]) == 2 and parts[-2] in SLD:
+        return ".".join(parts[-3:])
+    return ".".join(parts[-2:])
+
+
+def cookie_domains(hosts: dict) -> dict[str, str]:
+    """host -> the domain its site's cookies go to. A site runs on one address, so the cookies it sets carry no
+    Domain and would stay on the host that set them (log in on passport.ctrip.com, still logged out on
+    hotels.ctrip.com). The source sites set them on the base domain; so does the relay, for a base domain whose hosts
+    all belong to one site (two sites never share a cookie jar)."""
+    owners: dict[str, set] = {}
+    for h, e in hosts.items():
+        owners.setdefault(base_domain(h), set()).add(e["slug"])
+    return {h: base_domain(h) for h in hosts if len(owners[base_domain(h)]) == 1}
+
+
+def widen_cookie(value: str, domain: str | None) -> str:
+    if not domain:
+        return value
+    return COOKIE_DOMAIN.sub("", value) + "; Domain=" + domain
+
+
 def scrub(body: bytes, origin: str, host: str) -> bytes:
     """Gateway addresses a page still carries become the origin the browser used."""
     body = GATEWAY_URL.sub(origin.encode(), body)
@@ -105,6 +134,7 @@ class State:
             rnd["episode"] = cfg["episode"]
         with self.lock:
             self.cfg, self.hosts, self.round, self.loaded = cfg, hosts, rnd, time.time()
+            self.cookie_domain = cookie_domains(hosts)
 
 
 def directory_url(cfg: dict) -> str:
@@ -246,8 +276,10 @@ class Handler(BaseHTTPRequestHandler):
                         break
                 else:
                     v = GATEWAY_URL.sub(origin.encode(), v.encode()).decode()
-            if lk == "set-cookie" and v.split("=")[0].strip() in round_names:
-                continue
+            if lk == "set-cookie":
+                if v.split("=")[0].strip() in round_names:
+                    continue
+                v = widen_cookie(v, STATE.cookie_domain.get(host))
             self.send_header(k, v)
         self.send_header("Content-Length", str(len(data)))
         self.end_headers()
