@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06 10:14:05",
+ "built": "2026-12-06 11:25:15",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -1956,15 +1956,6 @@
    "rewrites": [],
    "slug": "tianyancha"
   },
-  "www.xiaohongshu.com": {
-   "cookie_prefixes": [
-    "xiaohongshu"
-   ],
-   "gw": "http://nexus-5897282a32004136bf6a63eadb5af593.36181.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "xiaohongshu"
-  },
   "www.zhihu.com": {
    "cookie_prefixes": [
     "zhihu"
@@ -1973,24 +1964,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "zhihu"
-  },
-  "xiaohongshu.com": {
-   "cookie_prefixes": [
-    "xiaohongshu"
-   ],
-   "gw": "http://nexus-5897282a32004136bf6a63eadb5af593.36181.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "xiaohongshu"
-  },
-  "xiaohongshu.local": {
-   "cookie_prefixes": [
-    "xiaohongshu"
-   ],
-   "gw": "http://nexus-5897282a32004136bf6a63eadb5af593.36181.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "xiaohongshu"
   },
   "you.ctrip.com": {
    "cookie_prefixes": [
@@ -2322,15 +2295,6 @@
    "hosts": [
     "www.tianyancha.com",
     "tianyancha.com"
-   ]
-  },
-  "xiaohongshu": {
-   "entry": "https://www.xiaohongshu.com/",
-   "gw": "http://nexus-5897282a32004136bf6a63eadb5af593.36181.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "xiaohongshu.com",
-    "xiaohongshu.local",
-    "www.xiaohongshu.com"
    ]
   },
   "zhihu": {
