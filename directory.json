@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06 10:01:49",
+ "built": "2026-12-06 10:02:52",
  "hosts": {
   "accounts.douban.com": {
    "cookie_prefixes": [
@@ -136,6 +136,20 @@
     ]
    ],
    "slug": "ctrip"
+  },
+  "c.liepin.com": {
+   "cookie_prefixes": [
+    "liepin"
+   ],
+   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "/c",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/c/\\1"
+    ]
+   ],
+   "slug": "liepin"
   },
   "c9.douban.com": {
    "cookie_prefixes": [
@@ -292,6 +306,15 @@
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
+  },
+  "douyin.com": {
+   "cookie_prefixes": [
+    "douyin"
+   ],
+   "gw": "http://nexus-6faa1dad8d47467aaafc3d73ed645318.45967.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "douyin"
   },
   "ebooking.ctrip.com": {
    "cookie_prefixes": [
@@ -474,6 +497,20 @@
    ],
    "slug": "anjuke"
   },
+  "h.liepin.com": {
+   "cookie_prefixes": [
+    "liepin"
+   ],
+   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "/h",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/h/\\1"
+    ]
+   ],
+   "slug": "liepin"
+  },
   "help.douban.com": {
    "cookie_prefixes": [
     "douban"
@@ -634,6 +671,20 @@
    ],
    "slug": "ctrip"
   },
+  "ir.liepin.com": {
+   "cookie_prefixes": [
+    "liepin"
+   ],
+   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "/ir",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/ir/\\1"
+    ]
+   ],
+   "slug": "liepin"
+  },
   "item.jd.com": {
    "cookie_prefixes": [
     "jd"
@@ -689,6 +740,20 @@
    "rewrites": [],
    "slug": "ke"
   },
+  "liepin.com": {
+   "cookie_prefixes": [
+    "liepin"
+   ],
+   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/\\1"
+    ]
+   ],
+   "slug": "liepin"
+  },
   "lipin.ctrip.com": {
    "cookie_prefixes": [
     "ctrip"
@@ -716,6 +781,20 @@
     ]
    ],
    "slug": "anjuke"
+  },
+  "lpt.liepin.com": {
+   "cookie_prefixes": [
+    "liepin"
+   ],
+   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "/lpt",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/lpt/\\1"
+    ]
+   ],
+   "slug": "liepin"
   },
   "m.ctrip.com": {
    "cookie_prefixes": [
@@ -941,6 +1020,15 @@
    "prefix": "",
    "rewrites": [],
    "slug": "anjuke"
+  },
+  "pkulaw.com": {
+   "cookie_prefixes": [
+    "pkulaw"
+   ],
+   "gw": "http://nexus-47cff07055a742ee80bdbd7952637556.42189.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "pkulaw"
   },
   "pub.ccgp.gov.cn": {
    "cookie_prefixes": [
@@ -1260,6 +1348,34 @@
    ],
    "slug": "ctrip"
   },
+  "vas.liepin.com": {
+   "cookie_prefixes": [
+    "liepin"
+   ],
+   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "/vas",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/vas/\\1"
+    ]
+   ],
+   "slug": "liepin"
+  },
+  "wow.liepin.com": {
+   "cookie_prefixes": [
+    "liepin"
+   ],
+   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "/wow",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/wow/\\1"
+    ]
+   ],
+   "slug": "liepin"
+  },
   "www.10jqka.com.cn": {
    "cookie_prefixes": [
     "ths"
@@ -1342,6 +1458,15 @@
    ],
    "slug": "douban"
   },
+  "www.douyin.com": {
+   "cookie_prefixes": [
+    "douyin"
+   ],
+   "gw": "http://nexus-6faa1dad8d47467aaafc3d73ed645318.45967.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "douyin"
+  },
   "www.jd.com": {
    "cookie_prefixes": [
     "jd"
@@ -1360,6 +1485,20 @@
    "rewrites": [],
    "slug": "ke"
   },
+  "www.liepin.com": {
+   "cookie_prefixes": [
+    "liepin"
+   ],
+   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/\\1"
+    ]
+   ],
+   "slug": "liepin"
+  },
   "www.manmanbuy.com": {
    "cookie_prefixes": [
     "manmanbuy"
@@ -1368,6 +1507,15 @@
    "prefix": "",
    "rewrites": [],
    "slug": "manmanbuy"
+  },
+  "www.pkulaw.com": {
+   "cookie_prefixes": [
+    "pkulaw"
+   ],
+   "gw": "http://nexus-47cff07055a742ee80bdbd7952637556.42189.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "pkulaw"
   },
   "www.scs.gov.cn": {
    "cookie_prefixes": [
@@ -1584,6 +1732,14 @@
     "www.douban.com"
    ]
   },
+  "douyin": {
+   "entry": "https://www.douyin.com/",
+   "gw": "http://nexus-6faa1dad8d47467aaafc3d73ed645318.45967.hyrl-sandbox.prod.woa.com:18888",
+   "hosts": [
+    "www.douyin.com",
+    "douyin.com"
+   ]
+  },
   "flk-archive": {
    "entry": "https://flk.npc.gov.cn/index",
    "gw": "http://nexus-4de1d8aa02a843b497c428cae573bc71.33957.hyrl-sandbox.prod.woa.com:18888",
@@ -1628,12 +1784,34 @@
     "sz.ke.com"
    ]
   },
+  "liepin": {
+   "entry": "https://www.liepin.com/",
+   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "hosts": [
+    "www.liepin.com",
+    "liepin.com",
+    "c.liepin.com",
+    "lpt.liepin.com",
+    "h.liepin.com",
+    "wow.liepin.com",
+    "ir.liepin.com",
+    "vas.liepin.com"
+   ]
+  },
   "manmanbuy": {
    "entry": "https://www.manmanbuy.com/",
    "gw": "http://nexus-cc4ec3ee159d49e38963fac40e996f72.32809.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "manmanbuy.com",
     "www.manmanbuy.com"
+   ]
+  },
+  "pkulaw": {
+   "entry": "https://www.pkulaw.com/",
+   "gw": "http://nexus-47cff07055a742ee80bdbd7952637556.42189.hyrl-sandbox.prod.woa.com:18888",
+   "hosts": [
+    "pkulaw.com",
+    "www.pkulaw.com"
    ]
   },
   "scs": {
