@@ -1,6 +1,15 @@
 {
- "built": "2026-12-06 10:12:02",
+ "built": "2026-12-06 10:14:05",
  "hosts": {
+  "about.gitlab.com": {
+   "cookie_prefixes": [
+    "gitlab"
+   ],
+   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "gitlab"
+  },
   "accounts.douban.com": {
    "cookie_prefixes": [
     "douban"
@@ -418,6 +427,20 @@
    ],
    "slug": "scs"
   },
+  "docs.gitlab.com": {
+   "cookie_prefixes": [
+    "gitlab"
+   ],
+   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [
+    [
+     "^(/.*)$",
+     "/help\\1"
+    ]
+   ],
+   "slug": "gitlab"
+  },
   "douban.com": {
    "cookie_prefixes": [
     "douban"
@@ -570,6 +593,15 @@
     ]
    ],
    "slug": "gamersky"
+  },
+  "gitlab.com": {
+   "cookie_prefixes": [
+    "gitlab"
+   ],
+   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "gitlab"
   },
   "globalbuy.ctrip.com": {
    "cookie_prefixes": [
@@ -1838,6 +1870,15 @@
    ],
    "slug": "gamersky"
   },
+  "www.gitlab.com": {
+   "cookie_prefixes": [
+    "gitlab"
+   ],
+   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "gitlab"
+  },
   "www.jd.com": {
    "cookie_prefixes": [
     "jd"
@@ -2165,6 +2206,16 @@
     "wt.gamersky.com",
     "www.gamersky.com",
     "www.gamersky.hk"
+   ]
+  },
+  "gitlab": {
+   "entry": "https://www.gitlab.com/",
+   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
+   "hosts": [
+    "gitlab.com",
+    "www.gitlab.com",
+    "docs.gitlab.com",
+    "about.gitlab.com"
    ]
   },
   "googlepatents-archive100": {
