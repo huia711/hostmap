@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06 09:57:40",
+ "built": "2026-12-06 09:58:43",
  "hosts": {
   "accounts.douban.com": {
    "cookie_prefixes": [
@@ -19,20 +19,6 @@
    ],
    "slug": "douban"
   },
-  "acg.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/acg/"
-    ]
-   ],
-   "slug": "gamersky"
-  },
   "anjuke.com": {
    "cookie_prefixes": [
     "anjuke"
@@ -50,20 +36,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "bilibili"
-  },
-  "app.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/app/"
-    ]
-   ],
-   "slug": "gamersky"
   },
   "artist.douban.com": {
    "cookie_prefixes": [
@@ -83,20 +55,6 @@
    "rewrites": [],
    "slug": "douban"
   },
-  "bbs.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/bbs/"
-    ]
-   ],
-   "slug": "gamersky"
-  },
   "beijing.douban.com": {
    "cookie_prefixes": [
     "douban"
@@ -115,15 +73,6 @@
    "rewrites": [],
    "slug": "douban"
   },
-  "bj.ke.com": {
-   "cookie_prefixes": [
-    "ke"
-   ],
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "ke"
-  },
   "blog.douban.com": {
    "cookie_prefixes": [
     "douban"
@@ -132,20 +81,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
-  },
-  "bns.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/bns/"
-    ]
-   ],
-   "slug": "gamersky"
   },
   "book.douban.com": {
    "cookie_prefixes": [
@@ -226,38 +161,6 @@
    "rewrites": [],
    "slug": "douban"
   },
-  "club.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/activity/(\\d+).*$",
-     "/club/activity/\\1/"
-    ],
-    [
-     "^(/.*)$",
-     "/club\\1"
-    ]
-   ],
-   "slug": "gamersky"
-  },
-  "codol.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/codol/"
-    ]
-   ],
-   "slug": "gamersky"
-  },
   "cqvip.com": {
    "cookie_prefixes": [
     "cqvip"
@@ -280,20 +183,6 @@
     ]
    ],
    "slug": "ctrip"
-  },
-  "csgo.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/csgo/"
-    ]
-   ],
-   "slug": "gamersky"
   },
   "ct.ctrip.com": {
    "cookie_prefixes": [
@@ -327,20 +216,6 @@
    "rewrites": [],
    "slug": "douban"
   },
-  "down.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^(/.*)$",
-     "/down\\1"
-    ]
-   ],
-   "slug": "gamersky"
-  },
   "ebooking.ctrip.com": {
    "cookie_prefixes": [
     "ctrip"
@@ -363,20 +238,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
-  },
-  "esports.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/esports/"
-    ]
-   ],
-   "slug": "gamersky"
   },
   "filev3.cqvip.com": {
    "cookie_prefixes": [
@@ -438,29 +299,6 @@
     ]
    ],
    "slug": "ctrip"
-  },
-  "gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "gamersky"
-  },
-  "gamersky.hk": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/store/"
-    ]
-   ],
-   "slug": "gamersky"
   },
   "globalbuy.ctrip.com": {
    "cookie_prefixes": [
@@ -536,15 +374,6 @@
    "rewrites": [],
    "slug": "anjuke"
   },
-  "gz.ke.com": {
-   "cookie_prefixes": [
-    "ke"
-   ],
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "ke"
-  },
   "gz.zu.anjuke.com": {
    "cookie_prefixes": [
     "anjuke"
@@ -618,20 +447,6 @@
     ]
    ],
    "slug": "ctrip"
-  },
-  "i.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^(/.*)$",
-     "/i\\1"
-    ]
-   ],
-   "slug": "gamersky"
   },
   "i0.hdslb.com": {
    "cookie_prefixes": [
@@ -764,29 +579,6 @@
     ]
    ],
    "slug": "ctrip"
-  },
-  "ke.com": {
-   "cookie_prefixes": [
-    "ke"
-   ],
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "ke"
-  },
-  "ku.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^(/.*)$",
-     "/ku\\1"
-    ]
-   ],
-   "slug": "gamersky"
   },
   "lipin.ctrip.com": {
    "cookie_prefixes": [
@@ -922,20 +714,6 @@
    ],
    "slug": "ctrip"
   },
-  "ol.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^(/.*)$",
-     "/ol\\1"
-    ]
-   ],
-   "slug": "gamersky"
-  },
   "order.jd.com": {
    "cookie_prefixes": [
     "jd"
@@ -949,20 +727,6 @@
     ]
    ],
    "slug": "jd"
-  },
-  "ow.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/ow/"
-    ]
-   ],
-   "slug": "gamersky"
   },
   "pages.anjukestatic.com": {
    "cookie_prefixes": [
@@ -1032,20 +796,6 @@
     ]
    ],
    "slug": "ctrip"
-  },
-  "pic.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^(/.*)$",
-     "/pic\\1"
-    ]
-   ],
-   "slug": "gamersky"
   },
   "pic1.ajkimg.com": {
    "cookie_prefixes": [
@@ -1125,15 +875,6 @@
    ],
    "slug": "jd"
   },
-  "sh.ke.com": {
-   "cookie_prefixes": [
-    "ke"
-   ],
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "ke"
-  },
   "shanghai.douban.com": {
    "cookie_prefixes": [
     "douban"
@@ -1166,20 +907,6 @@
    ],
    "slug": "ctrip"
   },
-  "shouyou.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^(/.*)$",
-     "/shouyou\\1"
-    ]
-   ],
-   "slug": "gamersky"
-  },
   "site.douban.com": {
    "cookie_prefixes": [
     "douban"
@@ -1194,20 +921,6 @@
    ],
    "slug": "douban"
   },
-  "so.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^(/.*)$",
-     "/so\\1"
-    ]
-   ],
-   "slug": "gamersky"
-  },
   "space.bilibili.com": {
    "cookie_prefixes": [
     "bilibili"
@@ -1216,29 +929,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "bilibili"
-  },
-  "store.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/store/"
-    ]
-   ],
-   "slug": "gamersky"
-  },
-  "sz.ke.com": {
-   "cookie_prefixes": [
-    "ke"
-   ],
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "ke"
   },
   "t.jd.com": {
    "cookie_prefixes": [
@@ -1347,48 +1037,6 @@
    ],
    "slug": "ctrip"
   },
-  "web-cps.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/web/"
-    ]
-   ],
-   "slug": "gamersky"
-  },
-  "web.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/web/"
-    ]
-   ],
-   "slug": "gamersky"
-  },
-  "wt.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/wt/"
-    ]
-   ],
-   "slug": "gamersky"
-  },
   "www.anjuke.com": {
    "cookie_prefixes": [
     "anjuke"
@@ -1439,34 +1087,6 @@
    ],
    "slug": "douban"
   },
-  "www.gamersky.com": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/AreaIndex/n.*$",
-     "/z/list_unlisted/"
-    ]
-   ],
-   "slug": "gamersky"
-  },
-  "www.gamersky.hk": {
-   "cookie_prefixes": [
-    "gamersky"
-   ],
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/.*$",
-     "/sat/store/"
-    ]
-   ],
-   "slug": "gamersky"
-  },
   "www.jd.com": {
    "cookie_prefixes": [
     "jd"
@@ -1475,15 +1095,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "jd"
-  },
-  "www.ke.com": {
-   "cookie_prefixes": [
-    "ke"
-   ],
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "ke"
   },
   "www.pkulaw.com": {
    "cookie_prefixes": [
@@ -1511,15 +1122,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "xiaohongshu"
-  },
-  "www.zhihu.com": {
-   "cookie_prefixes": [
-    "zhihu"
-   ],
-   "gw": "http://nexus-96e6f5fddf334f51b926af3d8d58a281.33093.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "zhihu"
   },
   "xiaohongshu.com": {
    "cookie_prefixes": [
@@ -1552,15 +1154,6 @@
     ]
    ],
    "slug": "ctrip"
-  },
-  "zhihu.com": {
-   "cookie_prefixes": [
-    "zhihu"
-   ],
-   "gw": "http://nexus-96e6f5fddf334f51b926af3d8d58a281.33093.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "zhihu"
   }
  },
  "sites": {
@@ -1678,36 +1271,6 @@
     "flk.npc.gov.cn"
    ]
   },
-  "gamersky": {
-   "entry": "https://www.gamersky.com/",
-   "gw": "http://nexus-ad83ce4737c24eee9c836057c5cc5ca0.36555.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "acg.gamersky.com",
-    "app.gamersky.com",
-    "bbs.gamersky.com",
-    "bns.gamersky.com",
-    "club.gamersky.com",
-    "codol.gamersky.com",
-    "csgo.gamersky.com",
-    "down.gamersky.com",
-    "esports.gamersky.com",
-    "gamersky.com",
-    "gamersky.hk",
-    "i.gamersky.com",
-    "ku.gamersky.com",
-    "ol.gamersky.com",
-    "ow.gamersky.com",
-    "pic.gamersky.com",
-    "shouyou.gamersky.com",
-    "so.gamersky.com",
-    "store.gamersky.com",
-    "web-cps.gamersky.com",
-    "web.gamersky.com",
-    "wt.gamersky.com",
-    "www.gamersky.com",
-    "www.gamersky.hk"
-   ]
-  },
   "googlepatents-archive100": {
    "entry": "https://patents.google.com/",
    "gw": "http://nexus-891af4b416214e7cb9b65c15a77299d7.40973.hyrl-sandbox.prod.woa.com:18888",
@@ -1733,18 +1296,6 @@
     "reg.jd.com"
    ]
   },
-  "ke": {
-   "entry": "https://www.ke.com/",
-   "gw": "http://nexus-ffcf0c170f63462daba5f908877fd0f1.34411.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "ke.com",
-    "www.ke.com",
-    "bj.ke.com",
-    "sh.ke.com",
-    "gz.ke.com",
-    "sz.ke.com"
-   ]
-  },
   "pkulaw": {
    "entry": "https://www.pkulaw.com/",
    "gw": "http://nexus-e95b82ba6f55451a9c2980969f9b1177.45363.hyrl-sandbox.prod.woa.com:18888",
@@ -1768,14 +1319,6 @@
     "xiaohongshu.com",
     "xiaohongshu.local",
     "www.xiaohongshu.com"
-   ]
-  },
-  "zhihu": {
-   "entry": "https://www.zhihu.com/",
-   "gw": "http://nexus-96e6f5fddf334f51b926af3d8d58a281.33093.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "zhihu.com",
-    "www.zhihu.com"
    ]
   }
  }
