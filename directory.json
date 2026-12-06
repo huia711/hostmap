@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06 09:55:37",
+ "built": "2026-12-06 09:57:40",
  "hosts": {
   "accounts.douban.com": {
    "cookie_prefixes": [
@@ -41,6 +41,15 @@
    "prefix": "",
    "rewrites": [],
    "slug": "anjuke"
+  },
+  "api.bilibili.com": {
+   "cookie_prefixes": [
+    "bilibili"
+   ],
+   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "bilibili"
   },
   "app.gamersky.com": {
    "cookie_prefixes": [
@@ -624,6 +633,33 @@
    ],
    "slug": "gamersky"
   },
+  "i0.hdslb.com": {
+   "cookie_prefixes": [
+    "bilibili"
+   ],
+   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "bilibili"
+  },
+  "i1.hdslb.com": {
+   "cookie_prefixes": [
+    "bilibili"
+   ],
+   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "bilibili"
+  },
+  "i2.hdslb.com": {
+   "cookie_prefixes": [
+    "bilibili"
+   ],
+   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "bilibili"
+  },
   "image.cqvip.com": {
    "cookie_prefixes": [
     "cqvip"
@@ -1066,6 +1102,15 @@
    ],
    "slug": "jd"
   },
+  "search.bilibili.com": {
+   "cookie_prefixes": [
+    "bilibili"
+   ],
+   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "bilibili"
+  },
   "search.jd.com": {
    "cookie_prefixes": [
     "jd"
@@ -1162,6 +1207,15 @@
     ]
    ],
    "slug": "gamersky"
+  },
+  "space.bilibili.com": {
+   "cookie_prefixes": [
+    "bilibili"
+   ],
+   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "bilibili"
   },
   "store.gamersky.com": {
    "cookie_prefixes": [
@@ -1344,6 +1398,15 @@
    "rewrites": [],
    "slug": "anjuke"
   },
+  "www.bilibili.com": {
+   "cookie_prefixes": [
+    "bilibili"
+   ],
+   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "bilibili"
+  },
   "www.cqvip.com": {
    "cookie_prefixes": [
     "cqvip"
@@ -1517,6 +1580,19 @@
     "pic1.ajkimg.com",
     "pic3.ajkimg.com",
     "pages.anjukestatic.com"
+   ]
+  },
+  "bilibili": {
+   "entry": "https://www.bilibili.com/",
+   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
+   "hosts": [
+    "www.bilibili.com",
+    "search.bilibili.com",
+    "space.bilibili.com",
+    "api.bilibili.com",
+    "i0.hdslb.com",
+    "i1.hdslb.com",
+    "i2.hdslb.com"
    ]
   },
   "cqvip": {
