@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06 09:53:32",
+ "built": "2026-12-06 09:54:34",
  "hosts": {
   "accounts.douban.com": {
    "cookie_prefixes": [
@@ -1046,6 +1046,16 @@
    ],
    "slug": "jd"
   },
+  "patents.google.com": {
+   "cookie_prefixes": [
+    "googlepatents-archive100",
+    "googlepatents_archive100"
+   ],
+   "gw": "http://nexus-891af4b416214e7cb9b65c15a77299d7.40973.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "googlepatents-archive100"
+  },
   "piao.ctrip.com": {
    "cookie_prefixes": [
     "ctrip"
@@ -1773,6 +1783,13 @@
     "wt.gamersky.com",
     "www.gamersky.com",
     "www.gamersky.hk"
+   ]
+  },
+  "googlepatents-archive100": {
+   "entry": "https://patents.google.com/",
+   "gw": "http://nexus-891af4b416214e7cb9b65c15a77299d7.40973.hyrl-sandbox.prod.woa.com:18888",
+   "hosts": [
+    "patents.google.com"
    ]
   },
   "jd": {
