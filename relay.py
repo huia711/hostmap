@@ -125,12 +125,15 @@ def follow_directory(state: "State") -> None:
                 req = urllib.request.Request(url, headers={"Cache-Control": "no-cache", "User-Agent": "hostmap"})
                 new = json.loads(opener.open(req, timeout=20).read())
                 covered = set(cfg.get("covered") or cfg["hosts"])
-                hosts = {h: e for h, e in new["hosts"].items() if h in covered}
+                # a site missing from the directory (starting on another sandbox) keeps the address we have
+                hosts = {h: new["hosts"].get(h) or cfg["hosts"][h] for h in covered
+                         if h in new["hosts"] or h in cfg["hosts"]}
                 changed = {h for h, e in hosts.items() if cfg["hosts"].get(h, {}).get("gw") != e["gw"]}
                 if changed or set(hosts) != set(cfg["hosts"]):
                     disk = json.load(open(state.path, encoding="utf-8"))
-                    disk["hosts"], disk["sites"] = hosts, {k: v for k, v in new["sites"].items()
-                                                           if any(h in covered for h in v["hosts"])}
+                    sites = dict(cfg.get("sites") or {})
+                    sites.update({k: v for k, v in new["sites"].items() if any(h in covered for h in v["hosts"])})
+                    disk["hosts"], disk["sites"] = hosts, sites
                     disk["directory_built"] = new.get("built")
                     tmp = state.path + ".tmp"
                     with open(tmp, "w", encoding="utf-8") as f:
