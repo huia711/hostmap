@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06 16:59:43",
+ "built": "2026-12-06 18:57:59",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -1312,6 +1312,16 @@
    "rewrites": [],
    "slug": "pkulaw"
   },
+  "price.pcauto.com.cn": {
+   "cookie_prefixes": [
+    "pcauto-archive100",
+    "pcauto_archive100"
+   ],
+   "gw": "http://nexus-882b72006a544167b42a10ad86cbd854.38555.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "pcauto-archive100"
+  },
   "pub.ccgp.gov.cn": {
    "cookie_prefixes": [
     "ccgp"
@@ -2275,6 +2285,13 @@
    "hosts": [
     "manmanbuy.com",
     "www.manmanbuy.com"
+   ]
+  },
+  "pcauto-archive100": {
+   "entry": "https://price.pcauto.com.cn/",
+   "gw": "http://nexus-882b72006a544167b42a10ad86cbd854.38555.hyrl-sandbox.prod.woa.com:18888",
+   "hosts": [
+    "price.pcauto.com.cn"
    ]
   },
   "pkulaw": {
