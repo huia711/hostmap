@@ -1,15 +1,6 @@
 {
- "built": "2026-12-05 20:19:08",
+ "built": "2026-12-06 09:50:29",
  "hosts": {
-  "about.gitlab.com": {
-   "cookie_prefixes": [
-    "gitlab"
-   ],
-   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "gitlab"
-  },
   "accounts.douban.com": {
    "cookie_prefixes": [
     "douban"
@@ -69,15 +60,6 @@
    "rewrites": [],
    "slug": "anjuke"
   },
-  "api.bilibili.com": {
-   "cookie_prefixes": [
-    "bilibili"
-   ],
-   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "bilibili"
-  },
   "app.gamersky.com": {
    "cookie_prefixes": [
     "gamersky"
@@ -109,15 +91,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
-  },
-  "basic.10jqka.com.cn": {
-   "cookie_prefixes": [
-    "ths"
-   ],
-   "gw": "http://nexus-1b38f1e4cbde431c92f62fcf3263eaba.32945.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "ths"
   },
   "bbs.gamersky.com": {
    "cookie_prefixes": [
@@ -219,20 +192,6 @@
     ]
    ],
    "slug": "ctrip"
-  },
-  "c.liepin.com": {
-   "cookie_prefixes": [
-    "liepin"
-   ],
-   "gw": "http://nexus-656fcf0fb4aa4974b39ec40ee81f4e47.41849.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "/c",
-   "rewrites": [
-    [
-     "^/(.*)$",
-     "/c/\\1"
-    ]
-   ],
-   "slug": "liepin"
   },
   "c9.douban.com": {
    "cookie_prefixes": [
@@ -386,33 +345,6 @@
    "rewrites": [],
    "slug": "ctrip"
   },
-  "data.10jqka.com.cn": {
-   "cookie_prefixes": [
-    "ths"
-   ],
-   "gw": "http://nexus-1b38f1e4cbde431c92f62fcf3263eaba.32945.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/$",
-     "/datacenter/"
-    ],
-    [
-     "^/(.+)$",
-     "/\\1"
-    ]
-   ],
-   "slug": "ths"
-  },
-  "dianping.com": {
-   "cookie_prefixes": [
-    "dianping"
-   ],
-   "gw": "http://nexus-d4dd352912f54e83b19a9b49b392b18b.38559.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "dianping"
-  },
   "dl.scs.gov.cn": {
    "cookie_prefixes": [
     "scs"
@@ -427,20 +359,6 @@
    ],
    "slug": "scs"
   },
-  "docs.gitlab.com": {
-   "cookie_prefixes": [
-    "gitlab"
-   ],
-   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^(/.*)$",
-     "/help\\1"
-    ]
-   ],
-   "slug": "gitlab"
-  },
   "douban.com": {
    "cookie_prefixes": [
     "douban"
@@ -449,15 +367,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
-  },
-  "douyin.com": {
-   "cookie_prefixes": [
-    "douyin"
-   ],
-   "gw": "http://nexus-05e9f380771548f69fd2546ccb47543e.46821.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "douyin"
   },
   "down.gamersky.com": {
    "cookie_prefixes": [
@@ -594,15 +503,6 @@
    ],
    "slug": "gamersky"
   },
-  "gitlab.com": {
-   "cookie_prefixes": [
-    "gitlab"
-   ],
-   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "gitlab"
-  },
   "globalbuy.ctrip.com": {
    "cookie_prefixes": [
     "ctrip"
@@ -700,20 +600,6 @@
    ],
    "slug": "anjuke"
   },
-  "h.liepin.com": {
-   "cookie_prefixes": [
-    "liepin"
-   ],
-   "gw": "http://nexus-656fcf0fb4aa4974b39ec40ee81f4e47.41849.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "/h",
-   "rewrites": [
-    [
-     "^/(.*)$",
-     "/h/\\1"
-    ]
-   ],
-   "slug": "liepin"
-  },
   "help.douban.com": {
    "cookie_prefixes": [
     "douban"
@@ -802,33 +688,6 @@
    ],
    "slug": "gamersky"
   },
-  "i0.hdslb.com": {
-   "cookie_prefixes": [
-    "bilibili"
-   ],
-   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "bilibili"
-  },
-  "i1.hdslb.com": {
-   "cookie_prefixes": [
-    "bilibili"
-   ],
-   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "bilibili"
-  },
-  "i2.hdslb.com": {
-   "cookie_prefixes": [
-    "bilibili"
-   ],
-   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "bilibili"
-  },
   "image.cqvip.com": {
    "cookie_prefixes": [
     "cqvip"
@@ -887,20 +746,6 @@
     ]
    ],
    "slug": "ctrip"
-  },
-  "ir.liepin.com": {
-   "cookie_prefixes": [
-    "liepin"
-   ],
-   "gw": "http://nexus-656fcf0fb4aa4974b39ec40ee81f4e47.41849.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "/ir",
-   "rewrites": [
-    [
-     "^/(.*)$",
-     "/ir/\\1"
-    ]
-   ],
-   "slug": "liepin"
   },
   "item.jd.com": {
    "cookie_prefixes": [
@@ -971,20 +816,6 @@
    ],
    "slug": "gamersky"
   },
-  "liepin.com": {
-   "cookie_prefixes": [
-    "liepin"
-   ],
-   "gw": "http://nexus-656fcf0fb4aa4974b39ec40ee81f4e47.41849.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/(.*)$",
-     "/\\1"
-    ]
-   ],
-   "slug": "liepin"
-  },
   "lipin.ctrip.com": {
    "cookie_prefixes": [
     "ctrip"
@@ -1012,20 +843,6 @@
     ]
    ],
    "slug": "anjuke"
-  },
-  "lpt.liepin.com": {
-   "cookie_prefixes": [
-    "liepin"
-   ],
-   "gw": "http://nexus-656fcf0fb4aa4974b39ec40ee81f4e47.41849.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "/lpt",
-   "rewrites": [
-    [
-     "^/(.*)$",
-     "/lpt/\\1"
-    ]
-   ],
-   "slug": "liepin"
   },
   "m.ctrip.com": {
    "cookie_prefixes": [
@@ -1058,15 +875,6 @@
     ]
    ],
    "slug": "jd"
-  },
-  "manmanbuy.com": {
-   "cookie_prefixes": [
-    "manmanbuy"
-   ],
-   "gw": "http://nexus-0638d802a9d24ab09862f8f2ffb71600.33955.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "manmanbuy"
   },
   "map.amap.com": {
    "cookie_prefixes": [
@@ -1150,15 +958,6 @@
     ]
    ],
    "slug": "ctrip"
-  },
-  "news.10jqka.com.cn": {
-   "cookie_prefixes": [
-    "ths"
-   ],
-   "gw": "http://nexus-1b38f1e4cbde431c92f62fcf3263eaba.32945.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "ths"
   },
   "ol.gamersky.com": {
    "cookie_prefixes": [
@@ -1247,16 +1046,6 @@
    ],
    "slug": "jd"
   },
-  "patents.google.com": {
-   "cookie_prefixes": [
-    "googlepatents-archive100",
-    "googlepatents_archive100"
-   ],
-   "gw": "http://nexus-7d9d40c23c834de8baf2a71c25d5fd22.45863.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "googlepatents-archive100"
-  },
   "piao.ctrip.com": {
    "cookie_prefixes": [
     "ctrip"
@@ -1312,16 +1101,6 @@
    "rewrites": [],
    "slug": "pkulaw"
   },
-  "price.pcauto.com.cn": {
-   "cookie_prefixes": [
-    "pcauto-archive100",
-    "pcauto_archive100"
-   ],
-   "gw": "http://nexus-882b72006a544167b42a10ad86cbd854.38555.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "pcauto-archive100"
-  },
   "pub.ccgp.gov.cn": {
    "cookie_prefixes": [
     "ccgp"
@@ -1376,15 +1155,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "scs"
-  },
-  "search.bilibili.com": {
-   "cookie_prefixes": [
-    "bilibili"
-   ],
-   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "bilibili"
   },
   "search.ccgp.gov.cn": {
    "cookie_prefixes": [
@@ -1492,29 +1262,6 @@
    ],
    "slug": "gamersky"
   },
-  "space.bilibili.com": {
-   "cookie_prefixes": [
-    "bilibili"
-   ],
-   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "bilibili"
-  },
-  "stockpage.10jqka.com.cn": {
-   "cookie_prefixes": [
-    "ths"
-   ],
-   "gw": "http://nexus-1b38f1e4cbde431c92f62fcf3263eaba.32945.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/(\\d{6})/(.*)$",
-     "/\\1/\\2"
-    ]
-   ],
-   "slug": "ths"
-  },
   "store.gamersky.com": {
    "cookie_prefixes": [
     "gamersky"
@@ -1551,15 +1298,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "ke"
-  },
-  "t.dianping.com": {
-   "cookie_prefixes": [
-    "dianping"
-   ],
-   "gw": "http://nexus-d4dd352912f54e83b19a9b49b392b18b.38559.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "dianping"
   },
   "t.jd.com": {
    "cookie_prefixes": [
@@ -1640,20 +1378,6 @@
    ],
    "slug": "ctrip"
   },
-  "upass.10jqka.com.cn": {
-   "cookie_prefixes": [
-    "ths"
-   ],
-   "gw": "http://nexus-1b38f1e4cbde431c92f62fcf3263eaba.32945.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/login.*$",
-     "/login/"
-    ]
-   ],
-   "slug": "ths"
-  },
   "user.anjuke.com": {
    "cookie_prefixes": [
     "anjuke"
@@ -1681,20 +1405,6 @@
     ]
    ],
    "slug": "ctrip"
-  },
-  "vas.liepin.com": {
-   "cookie_prefixes": [
-    "liepin"
-   ],
-   "gw": "http://nexus-656fcf0fb4aa4974b39ec40ee81f4e47.41849.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "/vas",
-   "rewrites": [
-    [
-     "^/(.*)$",
-     "/vas/\\1"
-    ]
-   ],
-   "slug": "liepin"
   },
   "web-cps.gamersky.com": {
    "cookie_prefixes": [
@@ -1724,20 +1434,6 @@
    ],
    "slug": "gamersky"
   },
-  "wow.liepin.com": {
-   "cookie_prefixes": [
-    "liepin"
-   ],
-   "gw": "http://nexus-656fcf0fb4aa4974b39ec40ee81f4e47.41849.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "/wow",
-   "rewrites": [
-    [
-     "^/(.*)$",
-     "/wow/\\1"
-    ]
-   ],
-   "slug": "liepin"
-  },
   "wt.gamersky.com": {
    "cookie_prefixes": [
     "gamersky"
@@ -1751,20 +1447,6 @@
     ]
    ],
    "slug": "gamersky"
-  },
-  "www.10jqka.com.cn": {
-   "cookie_prefixes": [
-    "ths"
-   ],
-   "gw": "http://nexus-1b38f1e4cbde431c92f62fcf3263eaba.32945.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/(.*)$",
-     "/\\1"
-    ]
-   ],
-   "slug": "ths"
   },
   "www.amap.com": {
    "cookie_prefixes": [
@@ -1783,15 +1465,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "anjuke"
-  },
-  "www.bilibili.com": {
-   "cookie_prefixes": [
-    "bilibili"
-   ],
-   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "bilibili"
   },
   "www.ccgp.gov.cn": {
    "cookie_prefixes": [
@@ -1820,15 +1493,6 @@
    "rewrites": [],
    "slug": "ctrip"
   },
-  "www.dianping.com": {
-   "cookie_prefixes": [
-    "dianping"
-   ],
-   "gw": "http://nexus-d4dd352912f54e83b19a9b49b392b18b.38559.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "dianping"
-  },
   "www.douban.com": {
    "cookie_prefixes": [
     "douban"
@@ -1842,15 +1506,6 @@
     ]
    ],
    "slug": "douban"
-  },
-  "www.douyin.com": {
-   "cookie_prefixes": [
-    "douyin"
-   ],
-   "gw": "http://nexus-05e9f380771548f69fd2546ccb47543e.46821.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "douyin"
   },
   "www.gamersky.com": {
    "cookie_prefixes": [
@@ -1880,15 +1535,6 @@
    ],
    "slug": "gamersky"
   },
-  "www.gitlab.com": {
-   "cookie_prefixes": [
-    "gitlab"
-   ],
-   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "gitlab"
-  },
   "www.jd.com": {
    "cookie_prefixes": [
     "jd"
@@ -1906,29 +1552,6 @@
    "prefix": "",
    "rewrites": [],
    "slug": "ke"
-  },
-  "www.liepin.com": {
-   "cookie_prefixes": [
-    "liepin"
-   ],
-   "gw": "http://nexus-656fcf0fb4aa4974b39ec40ee81f4e47.41849.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [
-    [
-     "^/(.*)$",
-     "/\\1"
-    ]
-   ],
-   "slug": "liepin"
-  },
-  "www.manmanbuy.com": {
-   "cookie_prefixes": [
-    "manmanbuy"
-   ],
-   "gw": "http://nexus-0638d802a9d24ab09862f8f2ffb71600.33955.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "manmanbuy"
   },
   "www.pkulaw.com": {
    "cookie_prefixes": [
@@ -2016,15 +1639,6 @@
    ],
    "slug": "ctrip"
   },
-  "yuanchuang.10jqka.com.cn": {
-   "cookie_prefixes": [
-    "ths"
-   ],
-   "gw": "http://nexus-1b38f1e4cbde431c92f62fcf3263eaba.32945.hyrl-sandbox.prod.woa.com:18888",
-   "prefix": "",
-   "rewrites": [],
-   "slug": "ths"
-  },
   "zhihu.com": {
    "cookie_prefixes": [
     "zhihu"
@@ -2062,19 +1676,6 @@
     "pic1.ajkimg.com",
     "pic3.ajkimg.com",
     "pages.anjukestatic.com"
-   ]
-  },
-  "bilibili": {
-   "entry": "https://www.bilibili.com/",
-   "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "www.bilibili.com",
-    "search.bilibili.com",
-    "space.bilibili.com",
-    "api.bilibili.com",
-    "i0.hdslb.com",
-    "i1.hdslb.com",
-    "i2.hdslb.com"
    ]
   },
   "ccgp": {
@@ -2129,15 +1730,6 @@
     "you.ctrip.com"
    ]
   },
-  "dianping": {
-   "entry": "https://www.dianping.com/",
-   "gw": "http://nexus-d4dd352912f54e83b19a9b49b392b18b.38559.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "www.dianping.com",
-    "t.dianping.com",
-    "dianping.com"
-   ]
-  },
   "douban": {
    "entry": "https://www.douban.com/",
    "gw": "http://nexus-32fbe1b0ce024b048732caf04f5e892b.43831.hyrl-sandbox.prod.woa.com:18888",
@@ -2171,14 +1763,6 @@
     "site.douban.com",
     "time.douban.com",
     "www.douban.com"
-   ]
-  },
-  "douyin": {
-   "entry": "https://www.douyin.com/",
-   "gw": "http://nexus-05e9f380771548f69fd2546ccb47543e.46821.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "www.douyin.com",
-    "douyin.com"
    ]
   },
   "flk-archive": {
@@ -2218,23 +1802,6 @@
     "www.gamersky.hk"
    ]
   },
-  "gitlab": {
-   "entry": "https://www.gitlab.com/",
-   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "gitlab.com",
-    "www.gitlab.com",
-    "docs.gitlab.com",
-    "about.gitlab.com"
-   ]
-  },
-  "googlepatents-archive100": {
-   "entry": "https://patents.google.com/",
-   "gw": "http://nexus-7d9d40c23c834de8baf2a71c25d5fd22.45863.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "patents.google.com"
-   ]
-  },
   "jd": {
    "entry": "https://www.jd.com/",
    "gw": "http://nexus-c3726684299f4ef3b9d13109c085c96e.38989.hyrl-sandbox.prod.woa.com:18888",
@@ -2265,35 +1832,6 @@
     "sz.ke.com"
    ]
   },
-  "liepin": {
-   "entry": "https://www.liepin.com/",
-   "gw": "http://nexus-656fcf0fb4aa4974b39ec40ee81f4e47.41849.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "www.liepin.com",
-    "liepin.com",
-    "c.liepin.com",
-    "lpt.liepin.com",
-    "h.liepin.com",
-    "wow.liepin.com",
-    "ir.liepin.com",
-    "vas.liepin.com"
-   ]
-  },
-  "manmanbuy": {
-   "entry": "https://www.manmanbuy.com/",
-   "gw": "http://nexus-0638d802a9d24ab09862f8f2ffb71600.33955.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "manmanbuy.com",
-    "www.manmanbuy.com"
-   ]
-  },
-  "pcauto-archive100": {
-   "entry": "https://price.pcauto.com.cn/",
-   "gw": "http://nexus-882b72006a544167b42a10ad86cbd854.38555.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "price.pcauto.com.cn"
-   ]
-  },
   "pkulaw": {
    "entry": "https://www.pkulaw.com/",
    "gw": "http://nexus-e95b82ba6f55451a9c2980969f9b1177.45363.hyrl-sandbox.prod.woa.com:18888",
@@ -2318,19 +1856,6 @@
    "gw": "http://nexus-8fc40c65ec5d488c8f597de00e17182a.39041.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.stats.gov.cn"
-   ]
-  },
-  "ths": {
-   "entry": "https://www.10jqka.com.cn/",
-   "gw": "http://nexus-1b38f1e4cbde431c92f62fcf3263eaba.32945.hyrl-sandbox.prod.woa.com:18888",
-   "hosts": [
-    "www.10jqka.com.cn",
-    "data.10jqka.com.cn",
-    "stockpage.10jqka.com.cn",
-    "news.10jqka.com.cn",
-    "yuanchuang.10jqka.com.cn",
-    "basic.10jqka.com.cn",
-    "upass.10jqka.com.cn"
    ]
   },
   "tianyancha": {
