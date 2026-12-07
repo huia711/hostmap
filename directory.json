@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07 21:28:01",
+ "built": "2026-12-08 07:10:03",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -1405,6 +1405,15 @@
    ],
    "slug": "jd"
   },
+  "s.weibo.com": {
+   "cookie_prefixes": [
+    "weibo"
+   ],
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "weibo"
+  },
   "scs.gov.cn": {
    "cookie_prefixes": [
     "scs"
@@ -2508,7 +2517,8 @@
    "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "weibo.com",
-    "www.weibo.com"
+    "www.weibo.com",
+    "s.weibo.com"
    ],
    "name": "微博",
    "url": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888/"
