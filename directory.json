@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07 11:18:00",
+ "built": "2026-12-07 11:48:07",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -109,6 +109,20 @@
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
+  },
+  "baokao.offcn.com": {
+   "cookie_prefixes": [
+    "offcn"
+   ],
+   "gw": "http://nexus-ab58cb1fb7ab4610a9a4c1cfe005f3de.36153.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "/baokao",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/baokao/\\1"
+    ]
+   ],
+   "slug": "offcn"
   },
   "basic.10jqka.com.cn": {
    "cookie_prefixes": [
@@ -971,6 +985,20 @@
    ],
    "slug": "gamersky"
   },
+  "learn.offcn.com": {
+   "cookie_prefixes": [
+    "offcn"
+   ],
+   "gw": "http://nexus-ab58cb1fb7ab4610a9a4c1cfe005f3de.36153.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "/learn",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/learn/\\1"
+    ]
+   ],
+   "slug": "offcn"
+  },
   "liepin.com": {
    "cookie_prefixes": [
     "liepin"
@@ -1063,7 +1091,7 @@
    "cookie_prefixes": [
     "manmanbuy"
    ],
-   "gw": "http://nexus-cc4ec3ee159d49e38963fac40e996f72.32809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-85a75ef7cb744d9eb82fe69fd9201d0b.38751.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "manmanbuy"
@@ -1159,6 +1187,15 @@
    "prefix": "",
    "rewrites": [],
    "slug": "ths"
+  },
+  "offcn.com": {
+   "cookie_prefixes": [
+    "offcn"
+   ],
+   "gw": "http://nexus-ab58cb1fb7ab4610a9a4c1cfe005f3de.36153.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "offcn"
   },
   "ol.gamersky.com": {
    "cookie_prefixes": [
@@ -1724,6 +1761,15 @@
    ],
    "slug": "gamersky"
   },
+  "weibo.com": {
+   "cookie_prefixes": [
+    "weibo"
+   ],
+   "gw": "http://nexus-4c2425fa3da34682b7cc934f9e4aaad0.45545.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "weibo"
+  },
   "wow.liepin.com": {
    "cookie_prefixes": [
     "liepin"
@@ -1925,10 +1971,24 @@
    "cookie_prefixes": [
     "manmanbuy"
    ],
-   "gw": "http://nexus-cc4ec3ee159d49e38963fac40e996f72.32809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-85a75ef7cb744d9eb82fe69fd9201d0b.38751.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "manmanbuy"
+  },
+  "www.offcn.com": {
+   "cookie_prefixes": [
+    "offcn"
+   ],
+   "gw": "http://nexus-ab58cb1fb7ab4610a9a4c1cfe005f3de.36153.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "/www",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/www/\\1"
+    ]
+   ],
+   "slug": "offcn"
   },
   "www.pkulaw.com": {
    "cookie_prefixes": [
@@ -1965,6 +2025,15 @@
    "prefix": "",
    "rewrites": [],
    "slug": "tianyancha"
+  },
+  "www.weibo.com": {
+   "cookie_prefixes": [
+    "weibo"
+   ],
+   "gw": "http://nexus-4c2425fa3da34682b7cc934f9e4aaad0.45545.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "weibo"
   },
   "www.xiaohongshu.com": {
    "cookie_prefixes": [
@@ -2033,6 +2102,15 @@
    "prefix": "",
    "rewrites": [],
    "slug": "zhihu"
+  },
+  "zw.offcn.com": {
+   "cookie_prefixes": [
+    "offcn"
+   ],
+   "gw": "http://nexus-ab58cb1fb7ab4610a9a4c1cfe005f3de.36153.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "offcn"
   }
  },
  "sites": {
@@ -2330,13 +2408,27 @@
   "manmanbuy": {
    "entry": "https://www.manmanbuy.com/",
    "episode_cookie": "manmanbuy_episode",
-   "gw": "http://nexus-cc4ec3ee159d49e38963fac40e996f72.32809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-85a75ef7cb744d9eb82fe69fd9201d0b.38751.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "manmanbuy.com",
     "www.manmanbuy.com"
    ],
    "name": "慢慢买",
-   "url": "http://nexus-cc4ec3ee159d49e38963fac40e996f72.32809.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-85a75ef7cb744d9eb82fe69fd9201d0b.38751.hyrl-sandbox.prod.woa.com:18888/"
+  },
+  "offcn": {
+   "entry": "https://offcn.com/gj/2027/psearch.html",
+   "episode_cookie": "offcn_episode",
+   "gw": "http://nexus-ab58cb1fb7ab4610a9a4c1cfe005f3de.36153.hyrl-sandbox.prod.woa.com:18888",
+   "hosts": [
+    "offcn.com",
+    "zw.offcn.com",
+    "www.offcn.com",
+    "baokao.offcn.com",
+    "learn.offcn.com"
+   ],
+   "name": "中公教育",
+   "url": "http://nexus-ab58cb1fb7ab4610a9a4c1cfe005f3de.36153.hyrl-sandbox.prod.woa.com:18888/gj/2027/psearch.html"
   },
   "pcauto-archive100": {
    "entry": "https://price.pcauto.com.cn/",
@@ -2409,6 +2501,17 @@
    ],
    "name": "天眼查",
    "url": "http://nexus-6698380cf6c3430d8eb493d0ab436e09.34811.hyrl-sandbox.prod.woa.com:18888/"
+  },
+  "weibo": {
+   "entry": "https://www.weibo.com/",
+   "episode_cookie": "weibo_episode",
+   "gw": "http://nexus-4c2425fa3da34682b7cc934f9e4aaad0.45545.hyrl-sandbox.prod.woa.com:18888",
+   "hosts": [
+    "weibo.com",
+    "www.weibo.com"
+   ],
+   "name": "微博",
+   "url": "http://nexus-4c2425fa3da34682b7cc934f9e4aaad0.45545.hyrl-sandbox.prod.woa.com:18888/"
   },
   "xiaohongshu": {
    "entry": "https://www.xiaohongshu.com/",
