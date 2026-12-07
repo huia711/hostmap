@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07 07:04:52",
+ "built": "2026-12-07 11:17:56",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -2038,16 +2038,20 @@
  "sites": {
   "amap": {
    "entry": "https://www.amap.com/",
+   "episode_cookie": "amap_episode",
    "gw": "http://nexus-e8d99c54ae1d42bd865891d42dc2ba8f.44181.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "amap.com",
     "www.amap.com",
     "amap-pc-ssr.amap.com",
     "map.amap.com"
-   ]
+   ],
+   "name": "高德地图",
+   "url": "http://nexus-e8d99c54ae1d42bd865891d42dc2ba8f.44181.hyrl-sandbox.prod.woa.com:18888/"
   },
   "anjuke": {
    "entry": "https://www.anjuke.com/",
+   "episode_cookie": "anjuke_episode",
    "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "anjuke.com",
@@ -2062,10 +2066,13 @@
     "pic1.ajkimg.com",
     "pic3.ajkimg.com",
     "pages.anjukestatic.com"
-   ]
+   ],
+   "name": "安居客",
+   "url": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888/"
   },
   "bilibili": {
    "entry": "https://www.bilibili.com/",
+   "episode_cookie": "bilibili_episode",
    "gw": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.bilibili.com",
@@ -2075,10 +2082,13 @@
     "i0.hdslb.com",
     "i1.hdslb.com",
     "i2.hdslb.com"
-   ]
+   ],
+   "name": "哔哩哔哩",
+   "url": "http://nexus-eec5913c4d3545bfb5f7ede51129008a.38587.hyrl-sandbox.prod.woa.com:18888/"
   },
   "ccgp": {
    "entry": "https://www.ccgp.gov.cn/",
+   "episode_cookie": "ccgp_episode",
    "gw": "http://nexus-ccbf2d5da4344a92bf1ce35ed5a1e7be.41003.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.ccgp.gov.cn",
@@ -2086,20 +2096,26 @@
     "search.ccgp.gov.cn",
     "pub.ccgp.gov.cn",
     "htgs.ccgp.gov.cn"
-   ]
+   ],
+   "name": "中国政府采购网",
+   "url": "http://nexus-ccbf2d5da4344a92bf1ce35ed5a1e7be.41003.hyrl-sandbox.prod.woa.com:18888/"
   },
   "cqvip": {
    "entry": "https://www.cqvip.com/",
+   "episode_cookie": "cqvip_episode",
    "gw": "http://nexus-9dd0893fbe4246b0a3898cbe61a43d86.45423.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.cqvip.com",
     "cqvip.com",
     "filev3.cqvip.com",
     "image.cqvip.com"
-   ]
+   ],
+   "name": "维普",
+   "url": "http://nexus-9dd0893fbe4246b0a3898cbe61a43d86.45423.hyrl-sandbox.prod.woa.com:18888/"
   },
   "ctrip": {
    "entry": "https://www.ctrip.com/",
+   "episode_cookie": "ctrip_episode",
    "gw": "http://nexus-e8d5f705bc02424c932ad8cf0e48903f.44075.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "bus.ctrip.com",
@@ -2127,19 +2143,25 @@
     "vacations.ctrip.com",
     "www.ctrip.com",
     "you.ctrip.com"
-   ]
+   ],
+   "name": "携程旅行",
+   "url": "http://nexus-e8d5f705bc02424c932ad8cf0e48903f.44075.hyrl-sandbox.prod.woa.com:18888/"
   },
   "dianping": {
    "entry": "https://www.dianping.com/",
+   "episode_cookie": "dianping_episode",
    "gw": "http://nexus-ca87971ad5874864bfe627aa373436ea.40493.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.dianping.com",
     "t.dianping.com",
     "dianping.com"
-   ]
+   ],
+   "name": "大众点评",
+   "url": "http://nexus-ca87971ad5874864bfe627aa373436ea.40493.hyrl-sandbox.prod.woa.com:18888/"
   },
   "douban": {
    "entry": "https://www.douban.com/",
+   "episode_cookie": "douban_episode",
    "gw": "http://nexus-32fbe1b0ce024b048732caf04f5e892b.43831.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "accounts.douban.com",
@@ -2171,25 +2193,34 @@
     "site.douban.com",
     "time.douban.com",
     "www.douban.com"
-   ]
+   ],
+   "name": "豆瓣",
+   "url": "http://nexus-32fbe1b0ce024b048732caf04f5e892b.43831.hyrl-sandbox.prod.woa.com:18888/"
   },
   "douyin": {
    "entry": "https://www.douyin.com/",
+   "episode_cookie": "douyin_episode",
    "gw": "http://nexus-6faa1dad8d47467aaafc3d73ed645318.45967.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.douyin.com",
     "douyin.com"
-   ]
+   ],
+   "name": "抖音",
+   "url": "http://nexus-6faa1dad8d47467aaafc3d73ed645318.45967.hyrl-sandbox.prod.woa.com:18888/"
   },
   "flk-archive": {
    "entry": "https://flk.npc.gov.cn/index",
+   "episode_cookie": "flk-archive_episode",
    "gw": "http://nexus-4de1d8aa02a843b497c428cae573bc71.33957.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "flk.npc.gov.cn"
-   ]
+   ],
+   "name": "国家法律法规数据库",
+   "url": "http://nexus-4de1d8aa02a843b497c428cae573bc71.33957.hyrl-sandbox.prod.woa.com:18888/index"
   },
   "gamersky": {
    "entry": "https://www.gamersky.com/",
+   "episode_cookie": "gamersky_episode",
    "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "acg.gamersky.com",
@@ -2216,27 +2247,36 @@
     "wt.gamersky.com",
     "www.gamersky.com",
     "www.gamersky.hk"
-   ]
+   ],
+   "name": "游民星空",
+   "url": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888/"
   },
   "gitlab": {
    "entry": "https://www.gitlab.com/",
+   "episode_cookie": "gitlab_episode",
    "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "gitlab.com",
     "www.gitlab.com",
     "docs.gitlab.com",
     "about.gitlab.com"
-   ]
+   ],
+   "name": "GitLab CE",
+   "url": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888/"
   },
   "googlepatents-archive100": {
    "entry": "https://patents.google.com/",
+   "episode_cookie": "googlepatents-archive100_episode",
    "gw": "http://nexus-99add4c8e4aa49bbaff38aba3d38e3d8.42587.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "patents.google.com"
-   ]
+   ],
+   "name": "Google Patents",
+   "url": "http://nexus-99add4c8e4aa49bbaff38aba3d38e3d8.42587.hyrl-sandbox.prod.woa.com:18888/"
   },
   "jd": {
    "entry": "https://www.jd.com/",
+   "episode_cookie": "jd_episode",
    "gw": "http://nexus-c3726684299f4ef3b9d13109c085c96e.38989.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.jd.com",
@@ -2251,10 +2291,13 @@
     "t.jd.com",
     "passport.jd.com",
     "reg.jd.com"
-   ]
+   ],
+   "name": "京东",
+   "url": "http://nexus-c3726684299f4ef3b9d13109c085c96e.38989.hyrl-sandbox.prod.woa.com:18888/"
   },
   "ke": {
    "entry": "https://www.ke.com/",
+   "episode_cookie": "ke_episode",
    "gw": "http://nexus-239ae256bcee45bf88b21cb5e0875187.33517.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "ke.com",
@@ -2263,10 +2306,13 @@
     "sh.ke.com",
     "gz.ke.com",
     "sz.ke.com"
-   ]
+   ],
+   "name": "贝壳找房",
+   "url": "http://nexus-239ae256bcee45bf88b21cb5e0875187.33517.hyrl-sandbox.prod.woa.com:18888/"
   },
   "liepin": {
    "entry": "https://www.liepin.com/",
+   "episode_cookie": "liepin_episode",
    "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.liepin.com",
@@ -2277,33 +2323,45 @@
     "wow.liepin.com",
     "ir.liepin.com",
     "vas.liepin.com"
-   ]
+   ],
+   "name": "猎聘",
+   "url": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888/"
   },
   "manmanbuy": {
    "entry": "https://www.manmanbuy.com/",
+   "episode_cookie": "manmanbuy_episode",
    "gw": "http://nexus-cc4ec3ee159d49e38963fac40e996f72.32809.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "manmanbuy.com",
     "www.manmanbuy.com"
-   ]
+   ],
+   "name": "慢慢买",
+   "url": "http://nexus-cc4ec3ee159d49e38963fac40e996f72.32809.hyrl-sandbox.prod.woa.com:18888/"
   },
   "pcauto-archive100": {
    "entry": "https://price.pcauto.com.cn/",
+   "episode_cookie": "pcauto-archive100_episode",
    "gw": "http://nexus-882b72006a544167b42a10ad86cbd854.38555.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "price.pcauto.com.cn"
-   ]
+   ],
+   "name": "太平洋汽车",
+   "url": "http://nexus-882b72006a544167b42a10ad86cbd854.38555.hyrl-sandbox.prod.woa.com:18888/"
   },
   "pkulaw": {
    "entry": "https://www.pkulaw.com/",
+   "episode_cookie": "pkulaw_episode",
    "gw": "http://nexus-47cff07055a742ee80bdbd7952637556.42189.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "pkulaw.com",
     "www.pkulaw.com"
-   ]
+   ],
+   "name": "北大法宝",
+   "url": "http://nexus-47cff07055a742ee80bdbd7952637556.42189.hyrl-sandbox.prod.woa.com:18888/"
   },
   "scs": {
    "entry": "https://www.scs.gov.cn/pp/gkweb/core/web/ui/business/home/gkhome.html",
+   "episode_cookie": "scs_episode",
    "gw": "http://nexus-3aa096d76716429a9a822e489376f4fa.45019.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "scs.gov.cn",
@@ -2311,17 +2369,23 @@
     "bm.scs.gov.cn",
     "subb.scs.gov.cn",
     "dl.scs.gov.cn"
-   ]
+   ],
+   "name": "国家公务员局",
+   "url": "http://nexus-3aa096d76716429a9a822e489376f4fa.45019.hyrl-sandbox.prod.woa.com:18888/pp/gkweb/core/web/ui/business/home/gkhome.html"
   },
   "statsgov": {
    "entry": "https://www.stats.gov.cn/",
+   "episode_cookie": "statsgov_episode",
    "gw": "http://nexus-e25fc94c859548b58f0a0472455c44a1.36725.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.stats.gov.cn"
-   ]
+   ],
+   "name": "国家统计局",
+   "url": "http://nexus-e25fc94c859548b58f0a0472455c44a1.36725.hyrl-sandbox.prod.woa.com:18888/"
   },
   "ths": {
    "entry": "https://www.10jqka.com.cn/",
+   "episode_cookie": "ths_episode",
    "gw": "http://nexus-1b38f1e4cbde431c92f62fcf3263eaba.32945.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.10jqka.com.cn",
@@ -2331,32 +2395,43 @@
     "yuanchuang.10jqka.com.cn",
     "basic.10jqka.com.cn",
     "upass.10jqka.com.cn"
-   ]
+   ],
+   "name": "同花顺",
+   "url": "http://nexus-1b38f1e4cbde431c92f62fcf3263eaba.32945.hyrl-sandbox.prod.woa.com:18888/"
   },
   "tianyancha": {
    "entry": "https://www.tianyancha.com/",
+   "episode_cookie": "tianyancha_episode",
    "gw": "http://nexus-6698380cf6c3430d8eb493d0ab436e09.34811.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.tianyancha.com",
     "tianyancha.com"
-   ]
+   ],
+   "name": "天眼查",
+   "url": "http://nexus-6698380cf6c3430d8eb493d0ab436e09.34811.hyrl-sandbox.prod.woa.com:18888/"
   },
   "xiaohongshu": {
    "entry": "https://www.xiaohongshu.com/",
+   "episode_cookie": "xiaohongshu_episode",
    "gw": "http://nexus-5897282a32004136bf6a63eadb5af593.36181.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "xiaohongshu.com",
     "xiaohongshu.local",
     "www.xiaohongshu.com"
-   ]
+   ],
+   "name": "小红书",
+   "url": "http://nexus-5897282a32004136bf6a63eadb5af593.36181.hyrl-sandbox.prod.woa.com:18888/"
   },
   "zhihu": {
    "entry": "https://www.zhihu.com/",
+   "episode_cookie": "zhihu_episode",
    "gw": "http://nexus-4f10e1e63a604728acc33bf14322c329.41429.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "zhihu.com",
     "www.zhihu.com"
-   ]
+   ],
+   "name": "知乎",
+   "url": "http://nexus-4f10e1e63a604728acc33bf14322c329.41429.hyrl-sandbox.prod.woa.com:18888/"
   }
  }
 }
