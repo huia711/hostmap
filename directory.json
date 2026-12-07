@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07 15:58:03",
+ "built": "2026-12-07 16:09:07",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -2012,7 +2012,7 @@
    "cookie_prefixes": [
     "statsgov"
    ],
-   "gw": "http://nexus-e25fc94c859548b58f0a0472455c44a1.36725.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-2de4f01307d646e8ae85891f5a2ffbd3.44191.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "statsgov"
@@ -2468,12 +2468,12 @@
   "statsgov": {
    "entry": "https://www.stats.gov.cn/",
    "episode_cookie": "statsgov_episode",
-   "gw": "http://nexus-e25fc94c859548b58f0a0472455c44a1.36725.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-2de4f01307d646e8ae85891f5a2ffbd3.44191.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.stats.gov.cn"
    ],
    "name": "国家统计局",
-   "url": "http://nexus-e25fc94c859548b58f0a0472455c44a1.36725.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-2de4f01307d646e8ae85891f5a2ffbd3.44191.hyrl-sandbox.prod.woa.com:18888/"
   },
   "ths": {
    "entry": "https://www.10jqka.com.cn/",
