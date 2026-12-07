@@ -28,6 +28,10 @@ python3 /opt/hostmap/hostmap.py status
 python3 /opt/hostmap/hostmap.py down     # 还原 /etc/hosts 和证书
 ```
 
+## 不装工具：直接用沙盒地址
+
+`directory.json` 的 `sites` 里每个站有 `url`（入口的沙盒地址）和 `episode_cookie`。浏览器直接打开 `url` 即可，页面里的链接都留在这个地址上。要判分时，开题前给这个地址设 HttpOnly cookie：`<episode_cookie>=<回合号>`，需要时加 `bench_scope=<题号>`。站点换沙盒后地址会变，开题前重新读一次。
+
 ## 说明
 
 - 站点会换沙盒，`directory.json` 随之更新；转发程序每分钟读一次，自动跟上，不用重装。
