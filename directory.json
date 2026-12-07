@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07 16:09:07",
+ "built": "2026-12-07 16:57:15",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -1354,7 +1354,7 @@
     "pcauto-archive100",
     "pcauto_archive100"
    ],
-   "gw": "http://nexus-882b72006a544167b42a10ad86cbd854.38555.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-43c702900cd44d9daf01ab1b3cf56076.46585.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pcauto-archive100"
@@ -2433,12 +2433,12 @@
   "pcauto-archive100": {
    "entry": "https://price.pcauto.com.cn/",
    "episode_cookie": "pcauto-archive100_episode",
-   "gw": "http://nexus-882b72006a544167b42a10ad86cbd854.38555.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-43c702900cd44d9daf01ab1b3cf56076.46585.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "price.pcauto.com.cn"
    ],
    "name": "太平洋汽车",
-   "url": "http://nexus-882b72006a544167b42a10ad86cbd854.38555.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-43c702900cd44d9daf01ab1b3cf56076.46585.hyrl-sandbox.prod.woa.com:18888/"
   },
   "pkulaw": {
    "entry": "https://www.pkulaw.com/",
