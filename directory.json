@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07 16:57:15",
+ "built": "2026-12-07 17:21:19",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -1765,7 +1765,7 @@
    "cookie_prefixes": [
     "weibo"
    ],
-   "gw": "http://nexus-77ed12d04cd347cc93872ed2e905352c.35859.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "weibo"
@@ -2030,7 +2030,7 @@
    "cookie_prefixes": [
     "weibo"
    ],
-   "gw": "http://nexus-77ed12d04cd347cc93872ed2e905352c.35859.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "weibo"
@@ -2505,13 +2505,13 @@
   "weibo": {
    "entry": "https://www.weibo.com/",
    "episode_cookie": "weibo_episode",
-   "gw": "http://nexus-77ed12d04cd347cc93872ed2e905352c.35859.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "weibo.com",
     "www.weibo.com"
    ],
    "name": "微博",
-   "url": "http://nexus-77ed12d04cd347cc93872ed2e905352c.35859.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888/"
   },
   "xiaohongshu": {
    "entry": "https://www.xiaohongshu.com/",
