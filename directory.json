@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07 14:55:50",
+ "built": "2026-12-07 15:56:00",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -552,7 +552,7 @@
     "flk-archive",
     "flk_archive"
    ],
-   "gw": "http://nexus-4de1d8aa02a843b497c428cae573bc71.33957.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-e8e7670b5500475382145d17f4e3d267.42127.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "flk-archive"
@@ -2289,12 +2289,12 @@
   "flk-archive": {
    "entry": "https://flk.npc.gov.cn/index",
    "episode_cookie": "flk-archive_episode",
-   "gw": "http://nexus-4de1d8aa02a843b497c428cae573bc71.33957.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-e8e7670b5500475382145d17f4e3d267.42127.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "flk.npc.gov.cn"
    ],
    "name": "国家法律法规数据库",
-   "url": "http://nexus-4de1d8aa02a843b497c428cae573bc71.33957.hyrl-sandbox.prod.woa.com:18888/index"
+   "url": "http://nexus-e8e7670b5500475382145d17f4e3d267.42127.hyrl-sandbox.prod.woa.com:18888/index"
   },
   "gamersky": {
    "entry": "https://www.gamersky.com/",
