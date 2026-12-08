@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09 07:36:49",
+ "built": "2026-12-09 07:45:53",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -46,7 +46,7 @@
    "cookie_prefixes": [
     "amap"
    ],
-   "gw": "http://nexus-e8d99c54ae1d42bd865891d42dc2ba8f.44181.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6d7109aba9414e44a627de3adfe8c8bc.33373.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "amap"
@@ -55,7 +55,7 @@
    "cookie_prefixes": [
     "amap"
    ],
-   "gw": "http://nexus-e8d99c54ae1d42bd865891d42dc2ba8f.44181.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6d7109aba9414e44a627de3adfe8c8bc.33373.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "amap"
@@ -1100,7 +1100,7 @@
    "cookie_prefixes": [
     "amap"
    ],
-   "gw": "http://nexus-e8d99c54ae1d42bd865891d42dc2ba8f.44181.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6d7109aba9414e44a627de3adfe8c8bc.33373.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "amap"
@@ -1825,7 +1825,7 @@
    "cookie_prefixes": [
     "amap"
    ],
-   "gw": "http://nexus-e8d99c54ae1d42bd865891d42dc2ba8f.44181.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6d7109aba9414e44a627de3adfe8c8bc.33373.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "amap"
@@ -2126,7 +2126,7 @@
   "amap": {
    "entry": "https://www.amap.com/",
    "episode_cookie": "amap_episode",
-   "gw": "http://nexus-e8d99c54ae1d42bd865891d42dc2ba8f.44181.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6d7109aba9414e44a627de3adfe8c8bc.33373.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "amap.com",
     "www.amap.com",
@@ -2134,7 +2134,7 @@
     "map.amap.com"
    ],
    "name": "高德地图",
-   "url": "http://nexus-e8d99c54ae1d42bd865891d42dc2ba8f.44181.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-6d7109aba9414e44a627de3adfe8c8bc.33373.hyrl-sandbox.prod.woa.com:18888/"
   },
   "anjuke": {
    "entry": "https://www.anjuke.com/",
