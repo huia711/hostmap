@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08 16:21:20",
+ "built": "2026-12-08 16:56:26",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -64,7 +64,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "anjuke"
@@ -635,7 +635,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "anjuke"
@@ -658,7 +658,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -672,7 +672,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -686,7 +686,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "anjuke"
@@ -704,7 +704,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1031,7 +1031,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1243,7 +1243,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "anjuke"
@@ -1326,7 +1326,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "anjuke"
@@ -1335,7 +1335,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "anjuke"
@@ -1704,7 +1704,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1834,7 +1834,7 @@
    "cookie_prefixes": [
     "anjuke"
    ],
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "anjuke"
@@ -2139,7 +2139,7 @@
   "anjuke": {
    "entry": "https://www.anjuke.com/",
    "episode_cookie": "anjuke_episode",
-   "gw": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "anjuke.com",
     "guangzhou.anjuke.com",
@@ -2155,7 +2155,7 @@
     "pages.anjukestatic.com"
    ],
    "name": "安居客",
-   "url": "http://nexus-407ddefa12444972ac595aac49a61f5a.38811.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-c08f7ae093604156a466816dd817a864.39905.hyrl-sandbox.prod.woa.com:18888/"
   },
   "bilibili": {
    "entry": "https://www.bilibili.com/",
