@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09 03:08:47",
+ "built": "2026-12-09 03:12:51",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -2057,7 +2057,7 @@
    "cookie_prefixes": [
     "zhihu"
    ],
-   "gw": "http://nexus-4f10e1e63a604728acc33bf14322c329.41429.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-963cd8e6caec455f9b010cb0d74ced40.35745.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "zhihu"
@@ -2107,7 +2107,7 @@
    "cookie_prefixes": [
     "zhihu"
    ],
-   "gw": "http://nexus-4f10e1e63a604728acc33bf14322c329.41429.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-963cd8e6caec455f9b010cb0d74ced40.35745.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "zhihu"
@@ -2538,13 +2538,13 @@
   "zhihu": {
    "entry": "https://www.zhihu.com/",
    "episode_cookie": "zhihu_episode",
-   "gw": "http://nexus-4f10e1e63a604728acc33bf14322c329.41429.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-963cd8e6caec455f9b010cb0d74ced40.35745.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "zhihu.com",
     "www.zhihu.com"
    ],
    "name": "知乎",
-   "url": "http://nexus-4f10e1e63a604728acc33bf14322c329.41429.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-963cd8e6caec455f9b010cb0d74ced40.35745.hyrl-sandbox.prod.woa.com:18888/"
   }
  }
 }
