@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09 07:30:39",
+ "built": "2026-12-09 07:33:42",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -32,7 +32,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -82,7 +82,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -137,7 +137,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -196,7 +196,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -312,7 +312,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -330,7 +330,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -367,7 +367,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -477,7 +477,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -514,7 +514,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -589,7 +589,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "gamersky"
@@ -598,7 +598,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -806,7 +806,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -975,7 +975,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1201,7 +1201,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1229,7 +1229,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1312,7 +1312,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1500,7 +1500,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1528,7 +1528,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1565,7 +1565,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1746,7 +1746,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1760,7 +1760,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1797,7 +1797,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1911,7 +1911,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1925,7 +1925,7 @@
    "cookie_prefixes": [
     "gamersky"
    ],
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -2308,7 +2308,7 @@
   "gamersky": {
    "entry": "https://www.gamersky.com/",
    "episode_cookie": "gamersky_episode",
-   "gw": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "acg.gamersky.com",
     "app.gamersky.com",
@@ -2336,7 +2336,7 @@
     "www.gamersky.hk"
    ],
    "name": "游民星空",
-   "url": "http://nexus-eec5797113e54ebfbe7c24ee5e233d81.45467.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-6279a51e9cf44ce4baed0277a4f9002c.36345.hyrl-sandbox.prod.woa.com:18888/"
   },
   "gitlab": {
    "entry": "https://www.gitlab.com/",
