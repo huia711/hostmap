@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08 15:11:10",
+ "built": "2026-12-08 16:21:20",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -114,7 +114,7 @@
    "cookie_prefixes": [
     "offcn"
    ],
-   "gw": "http://nexus-963cd8e6caec455f9b010cb0d74ced40.35745.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-269fcf3c9fcf40ff94efe6d8f050dc49.34827.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/baokao",
    "rewrites": [
     [
@@ -989,7 +989,7 @@
    "cookie_prefixes": [
     "offcn"
    ],
-   "gw": "http://nexus-963cd8e6caec455f9b010cb0d74ced40.35745.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-269fcf3c9fcf40ff94efe6d8f050dc49.34827.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/learn",
    "rewrites": [
     [
@@ -1192,7 +1192,7 @@
    "cookie_prefixes": [
     "offcn"
    ],
-   "gw": "http://nexus-963cd8e6caec455f9b010cb0d74ced40.35745.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-269fcf3c9fcf40ff94efe6d8f050dc49.34827.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "offcn"
@@ -1989,7 +1989,7 @@
    "cookie_prefixes": [
     "offcn"
    ],
-   "gw": "http://nexus-963cd8e6caec455f9b010cb0d74ced40.35745.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-269fcf3c9fcf40ff94efe6d8f050dc49.34827.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/www",
    "rewrites": [
     [
@@ -2116,7 +2116,7 @@
    "cookie_prefixes": [
     "offcn"
    ],
-   "gw": "http://nexus-963cd8e6caec455f9b010cb0d74ced40.35745.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-269fcf3c9fcf40ff94efe6d8f050dc49.34827.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "offcn"
@@ -2428,7 +2428,7 @@
   "offcn": {
    "entry": "https://offcn.com/gj/2027/psearch.html",
    "episode_cookie": "offcn_episode",
-   "gw": "http://nexus-963cd8e6caec455f9b010cb0d74ced40.35745.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-269fcf3c9fcf40ff94efe6d8f050dc49.34827.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "offcn.com",
     "zw.offcn.com",
@@ -2437,7 +2437,7 @@
     "learn.offcn.com"
    ],
    "name": "中公教育",
-   "url": "http://nexus-963cd8e6caec455f9b010cb0d74ced40.35745.hyrl-sandbox.prod.woa.com:18888/gj/2027/psearch.html"
+   "url": "http://nexus-269fcf3c9fcf40ff94efe6d8f050dc49.34827.hyrl-sandbox.prod.woa.com:18888/gj/2027/psearch.html"
   },
   "pcauto-archive100": {
    "entry": "https://price.pcauto.com.cn/",
