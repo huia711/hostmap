@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08 14:33:02",
+ "built": "2026-12-08 15:11:10",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -238,7 +238,7 @@
    "cookie_prefixes": [
     "liepin"
    ],
-   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-2c3fd00b8486489ebf2fb6f936cf4de5.45685.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/c",
    "rewrites": [
     [
@@ -718,7 +718,7 @@
    "cookie_prefixes": [
     "liepin"
    ],
-   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-2c3fd00b8486489ebf2fb6f936cf4de5.45685.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/h",
    "rewrites": [
     [
@@ -906,7 +906,7 @@
    "cookie_prefixes": [
     "liepin"
    ],
-   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-2c3fd00b8486489ebf2fb6f936cf4de5.45685.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/ir",
    "rewrites": [
     [
@@ -1003,7 +1003,7 @@
    "cookie_prefixes": [
     "liepin"
    ],
-   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-2c3fd00b8486489ebf2fb6f936cf4de5.45685.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1045,7 +1045,7 @@
    "cookie_prefixes": [
     "liepin"
    ],
-   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-2c3fd00b8486489ebf2fb6f936cf4de5.45685.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/lpt",
    "rewrites": [
     [
@@ -1732,7 +1732,7 @@
    "cookie_prefixes": [
     "liepin"
    ],
-   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-2c3fd00b8486489ebf2fb6f936cf4de5.45685.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/vas",
    "rewrites": [
     [
@@ -1783,7 +1783,7 @@
    "cookie_prefixes": [
     "liepin"
    ],
-   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-2c3fd00b8486489ebf2fb6f936cf4de5.45685.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/wow",
    "rewrites": [
     [
@@ -1966,7 +1966,7 @@
    "cookie_prefixes": [
     "liepin"
    ],
-   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-2c3fd00b8486489ebf2fb6f936cf4de5.45685.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -2400,7 +2400,7 @@
   "liepin": {
    "entry": "https://www.liepin.com/",
    "episode_cookie": "liepin_episode",
-   "gw": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-2c3fd00b8486489ebf2fb6f936cf4de5.45685.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.liepin.com",
     "liepin.com",
@@ -2412,7 +2412,7 @@
     "vas.liepin.com"
    ],
    "name": "猎聘",
-   "url": "http://nexus-5cf85bd2114d40879ae84ea972d234d8.33809.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-2c3fd00b8486489ebf2fb6f936cf4de5.45685.hyrl-sandbox.prod.woa.com:18888/"
   },
   "manmanbuy": {
    "entry": "https://www.manmanbuy.com/",
