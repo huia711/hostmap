@@ -1,11 +1,11 @@
 {
- "built": "2026-12-09 18:07:50",
+ "built": "2026-12-10 00:17:19",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
     "gitlab"
    ],
-   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-341762bb4c6742f292aafe2677078573.38909.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "gitlab"
@@ -445,7 +445,7 @@
    "cookie_prefixes": [
     "gitlab"
    ],
-   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-341762bb4c6742f292aafe2677078573.38909.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -612,7 +612,7 @@
    "cookie_prefixes": [
     "gitlab"
    ],
-   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-341762bb4c6742f292aafe2677078573.38909.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "gitlab"
@@ -1993,7 +1993,7 @@
    "cookie_prefixes": [
     "gitlab"
    ],
-   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-341762bb4c6742f292aafe2677078573.38909.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "gitlab"
@@ -2418,7 +2418,7 @@
   "gitlab": {
    "entry": "https://www.gitlab.com/",
    "episode_cookie": "gitlab_episode",
-   "gw": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-341762bb4c6742f292aafe2677078573.38909.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "gitlab.com",
     "www.gitlab.com",
@@ -2426,7 +2426,7 @@
     "about.gitlab.com"
    ],
    "name": "GitLab CE",
-   "url": "http://nexus-1a7ea3a17a4b414fa9a0e98adc624dd2.35267.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-341762bb4c6742f292aafe2677078573.38909.hyrl-sandbox.prod.woa.com:18888/"
   },
   "googlepatents-archive100": {
    "entry": "https://patents.google.com/",
