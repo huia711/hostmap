@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09 15:46:01",
+ "built": "2026-12-09 15:52:05",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -852,6 +852,15 @@
    "rewrites": [],
    "slug": "cqvip"
   },
+  "img.pcauto.com.cn": {
+   "cookie_prefixes": [
+    "pcauto"
+   ],
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "pcauto"
+  },
   "img1.doubanio.com": {
    "cookie_prefixes": [
     "douban"
@@ -961,6 +970,15 @@
     ]
    ],
    "slug": "ctrip"
+  },
+  "js.3conline.com": {
+   "cookie_prefixes": [
+    "pcauto"
+   ],
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "pcauto"
   },
   "ke.com": {
    "cookie_prefixes": [
@@ -1179,6 +1197,20 @@
    ],
    "slug": "ctrip"
   },
+  "my.pcauto.com.cn": {
+   "cookie_prefixes": [
+    "pcauto"
+   ],
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "/my",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/my/\\1"
+    ]
+   ],
+   "slug": "pcauto"
+  },
   "news.10jqka.com.cn": {
    "cookie_prefixes": [
     "ths"
@@ -1284,6 +1316,15 @@
    ],
    "slug": "jd"
   },
+  "passport3.pcauto.com.cn": {
+   "cookie_prefixes": [
+    "pcauto"
+   ],
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "pcauto"
+  },
   "patents.google.com": {
    "cookie_prefixes": [
     "googlepatents-archive100",
@@ -1351,13 +1392,17 @@
   },
   "price.pcauto.com.cn": {
    "cookie_prefixes": [
-    "pcauto-archive100",
-    "pcauto_archive100"
+    "pcauto"
    ],
-   "gw": "http://nexus-43c702900cd44d9daf01ab1b3cf56076.46585.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
-   "rewrites": [],
-   "slug": "pcauto-archive100"
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/\\1"
+    ]
+   ],
+   "slug": "pcauto"
   },
   "pub.ccgp.gov.cn": {
    "cookie_prefixes": [
@@ -1686,6 +1731,15 @@
    ],
    "slug": "ctrip"
   },
+  "ue.3conline.com": {
+   "cookie_prefixes": [
+    "pcauto"
+   ],
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "pcauto"
+  },
   "upass.10jqka.com.cn": {
    "cookie_prefixes": [
     "ths"
@@ -1999,6 +2053,20 @@
    ],
    "slug": "offcn"
   },
+  "www.pcauto.com.cn": {
+   "cookie_prefixes": [
+    "pcauto"
+   ],
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "/www",
+   "rewrites": [
+    [
+     "^/(.*)$",
+     "/www/\\1"
+    ]
+   ],
+   "slug": "pcauto"
+  },
   "www.pkulaw.com": {
    "cookie_prefixes": [
     "pkulaw"
@@ -2061,6 +2129,15 @@
    "prefix": "",
    "rewrites": [],
    "slug": "zhihu"
+  },
+  "www1.pcauto.com.cn": {
+   "cookie_prefixes": [
+    "pcauto"
+   ],
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "pcauto"
   },
   "xiaohongshu.com": {
    "cookie_prefixes": [
@@ -2439,15 +2516,22 @@
    "name": "中公教育",
    "url": "http://nexus-269fcf3c9fcf40ff94efe6d8f050dc49.34827.hyrl-sandbox.prod.woa.com:18888/gj/2027/psearch.html"
   },
-  "pcauto-archive100": {
+  "pcauto": {
    "entry": "https://price.pcauto.com.cn/",
-   "episode_cookie": "pcauto-archive100_episode",
-   "gw": "http://nexus-43c702900cd44d9daf01ab1b3cf56076.46585.hyrl-sandbox.prod.woa.com:18888",
+   "episode_cookie": "pcauto_episode",
+   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
-    "price.pcauto.com.cn"
+    "my.pcauto.com.cn",
+    "price.pcauto.com.cn",
+    "www.pcauto.com.cn",
+    "img.pcauto.com.cn",
+    "js.3conline.com",
+    "ue.3conline.com",
+    "www1.pcauto.com.cn",
+    "passport3.pcauto.com.cn"
    ],
    "name": "太平洋汽车",
-   "url": "http://nexus-43c702900cd44d9daf01ab1b3cf56076.46585.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888/"
   },
   "pkulaw": {
    "entry": "https://www.pkulaw.com/",
