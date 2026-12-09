@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09 16:47:20",
+ "built": "2026-12-09 16:53:24",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -2116,7 +2116,7 @@
    "cookie_prefixes": [
     "xiaohongshu"
    ],
-   "gw": "http://nexus-341762bb4c6742f292aafe2677078573.38909.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "xiaohongshu"
@@ -2143,7 +2143,7 @@
    "cookie_prefixes": [
     "xiaohongshu"
    ],
-   "gw": "http://nexus-341762bb4c6742f292aafe2677078573.38909.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "xiaohongshu"
@@ -2152,7 +2152,7 @@
    "cookie_prefixes": [
     "xiaohongshu"
    ],
-   "gw": "http://nexus-341762bb4c6742f292aafe2677078573.38909.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "xiaohongshu"
@@ -2610,14 +2610,14 @@
   "xiaohongshu": {
    "entry": "https://www.xiaohongshu.com/",
    "episode_cookie": "xiaohongshu_episode",
-   "gw": "http://nexus-341762bb4c6742f292aafe2677078573.38909.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "xiaohongshu.com",
     "xiaohongshu.local",
     "www.xiaohongshu.com"
    ],
    "name": "小红书",
-   "url": "http://nexus-341762bb4c6742f292aafe2677078573.38909.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888/"
   },
   "zhihu": {
    "entry": "https://www.zhihu.com/",
