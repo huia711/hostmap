@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09 15:52:05",
+ "built": "2026-12-09 16:42:14",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -468,7 +468,7 @@
    "cookie_prefixes": [
     "douyin"
    ],
-   "gw": "http://nexus-9e17f3e55eb646788d0059a362f38d06.33263.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-58427ecdc4b54fd6919f28db3f61e9ec.35803.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douyin"
@@ -1956,7 +1956,7 @@
    "cookie_prefixes": [
     "douyin"
    ],
-   "gw": "http://nexus-9e17f3e55eb646788d0059a362f38d06.33263.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-58427ecdc4b54fd6919f28db3f61e9ec.35803.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douyin"
@@ -2364,13 +2364,13 @@
   "douyin": {
    "entry": "https://www.douyin.com/",
    "episode_cookie": "douyin_episode",
-   "gw": "http://nexus-9e17f3e55eb646788d0059a362f38d06.33263.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-58427ecdc4b54fd6919f28db3f61e9ec.35803.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.douyin.com",
     "douyin.com"
    ],
    "name": "抖音",
-   "url": "http://nexus-9e17f3e55eb646788d0059a362f38d06.33263.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-58427ecdc4b54fd6919f28db3f61e9ec.35803.hyrl-sandbox.prod.woa.com:18888/"
   },
   "flk-archive": {
    "entry": "https://flk.npc.gov.cn/index",
