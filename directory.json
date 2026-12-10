@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10 12:29:54",
+ "built": "2026-12-10 15:15:30",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -73,7 +73,7 @@
    "cookie_prefixes": [
     "bilibili"
    ],
-   "gw": "http://nexus-9f6f5e7ce2ab48f496d62369f8f3dbc3.40051.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-44afd73e9c46419bb60331aee3d607e8.37003.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "bilibili"
@@ -820,7 +820,7 @@
    "cookie_prefixes": [
     "bilibili"
    ],
-   "gw": "http://nexus-9f6f5e7ce2ab48f496d62369f8f3dbc3.40051.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-44afd73e9c46419bb60331aee3d607e8.37003.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "bilibili"
@@ -829,7 +829,7 @@
    "cookie_prefixes": [
     "bilibili"
    ],
-   "gw": "http://nexus-9f6f5e7ce2ab48f496d62369f8f3dbc3.40051.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-44afd73e9c46419bb60331aee3d607e8.37003.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "bilibili"
@@ -838,7 +838,7 @@
    "cookie_prefixes": [
     "bilibili"
    ],
-   "gw": "http://nexus-9f6f5e7ce2ab48f496d62369f8f3dbc3.40051.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-44afd73e9c46419bb60331aee3d607e8.37003.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "bilibili"
@@ -1472,7 +1472,7 @@
    "cookie_prefixes": [
     "bilibili"
    ],
-   "gw": "http://nexus-9f6f5e7ce2ab48f496d62369f8f3dbc3.40051.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-44afd73e9c46419bb60331aee3d607e8.37003.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "bilibili"
@@ -1587,7 +1587,7 @@
    "cookie_prefixes": [
     "bilibili"
    ],
-   "gw": "http://nexus-9f6f5e7ce2ab48f496d62369f8f3dbc3.40051.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-44afd73e9c46419bb60331aee3d607e8.37003.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "bilibili"
@@ -1897,7 +1897,7 @@
    "cookie_prefixes": [
     "bilibili"
    ],
-   "gw": "http://nexus-9f6f5e7ce2ab48f496d62369f8f3dbc3.40051.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-44afd73e9c46419bb60331aee3d607e8.37003.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "bilibili"
@@ -2237,7 +2237,7 @@
   "bilibili": {
    "entry": "https://www.bilibili.com/",
    "episode_cookie": "bilibili_episode",
-   "gw": "http://nexus-9f6f5e7ce2ab48f496d62369f8f3dbc3.40051.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-44afd73e9c46419bb60331aee3d607e8.37003.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.bilibili.com",
     "search.bilibili.com",
@@ -2248,7 +2248,7 @@
     "i2.hdslb.com"
    ],
    "name": "哔哩哔哩",
-   "url": "http://nexus-9f6f5e7ce2ab48f496d62369f8f3dbc3.40051.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-44afd73e9c46419bb60331aee3d607e8.37003.hyrl-sandbox.prod.woa.com:18888/"
   },
   "ccgp": {
    "entry": "https://www.ccgp.gov.cn/",
