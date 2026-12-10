@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10 12:27:50",
+ "built": "2026-12-10 12:29:54",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -856,7 +856,7 @@
    "cookie_prefixes": [
     "pcauto"
    ],
-   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pcauto"
@@ -975,7 +975,7 @@
    "cookie_prefixes": [
     "pcauto"
    ],
-   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pcauto"
@@ -1201,7 +1201,7 @@
    "cookie_prefixes": [
     "pcauto"
    ],
-   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/my",
    "rewrites": [
     [
@@ -1320,7 +1320,7 @@
    "cookie_prefixes": [
     "pcauto"
    ],
-   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pcauto"
@@ -1394,7 +1394,7 @@
    "cookie_prefixes": [
     "pcauto"
    ],
-   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1735,7 +1735,7 @@
    "cookie_prefixes": [
     "pcauto"
    ],
-   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pcauto"
@@ -2057,7 +2057,7 @@
    "cookie_prefixes": [
     "pcauto"
    ],
-   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/www",
    "rewrites": [
     [
@@ -2134,7 +2134,7 @@
    "cookie_prefixes": [
     "pcauto"
    ],
-   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pcauto"
@@ -2519,7 +2519,7 @@
   "pcauto": {
    "entry": "https://price.pcauto.com.cn/",
    "episode_cookie": "pcauto_episode",
-   "gw": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "my.pcauto.com.cn",
     "price.pcauto.com.cn",
@@ -2531,7 +2531,7 @@
     "passport3.pcauto.com.cn"
    ],
    "name": "太平洋汽车",
-   "url": "http://nexus-af36690d151947db912f4807fd9d5ee9.37769.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-0c55f9c9be2c42b4a18d5cad56ddd2a4.43369.hyrl-sandbox.prod.woa.com:18888/"
   },
   "pkulaw": {
    "entry": "https://www.pkulaw.com/",
