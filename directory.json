@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14 09:33:58",
+ "built": "2026-12-14 09:35:01",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -280,7 +280,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -746,7 +746,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -929,7 +929,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -943,7 +943,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "jd"
@@ -1095,7 +1095,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1247,7 +1247,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1306,7 +1306,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1440,7 +1440,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1490,7 +1490,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1656,7 +1656,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1693,7 +1693,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -2002,7 +2002,7 @@
    "cookie_prefixes": [
     "jd"
    ],
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "jd"
@@ -2441,7 +2441,7 @@
   "jd": {
    "entry": "https://www.jd.com/",
    "episode_cookie": "jd_episode",
-   "gw": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.jd.com",
     "jd.com",
@@ -2457,7 +2457,7 @@
     "reg.jd.com"
    ],
    "name": "京东",
-   "url": "http://nexus-83933a7f556a4bd19f2b0764d6b4fc43.42887.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-3b865ba54c9f44e98a26c4741499a48f.38911.hyrl-sandbox.prod.woa.com:18888/"
   },
   "ke": {
    "entry": "https://www.ke.com/",
