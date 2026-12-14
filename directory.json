@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14 16:23:06",
+ "built": "2026-12-14 17:45:16",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -187,7 +187,7 @@
    "cookie_prefixes": [
     "scs"
    ],
-   "gw": "http://nexus-03f62220f883460783aedb8396693754.35281.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-eaa0d458a0d1453984ba8c9ee19bfab2.44349.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "scs"
@@ -431,7 +431,7 @@
    "cookie_prefixes": [
     "scs"
    ],
-   "gw": "http://nexus-03f62220f883460783aedb8396693754.35281.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-eaa0d458a0d1453984ba8c9ee19bfab2.44349.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/ext/dl.scs.gov.cn",
    "rewrites": [
     [
@@ -1463,7 +1463,7 @@
    "cookie_prefixes": [
     "scs"
    ],
-   "gw": "http://nexus-03f62220f883460783aedb8396693754.35281.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-eaa0d458a0d1453984ba8c9ee19bfab2.44349.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "scs"
@@ -1624,7 +1624,7 @@
    "cookie_prefixes": [
     "scs"
    ],
-   "gw": "http://nexus-03f62220f883460783aedb8396693754.35281.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-eaa0d458a0d1453984ba8c9ee19bfab2.44349.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/subb",
    "rewrites": [
     [
@@ -2080,7 +2080,7 @@
    "cookie_prefixes": [
     "scs"
    ],
-   "gw": "http://nexus-03f62220f883460783aedb8396693754.35281.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-eaa0d458a0d1453984ba8c9ee19bfab2.44349.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "scs"
@@ -2547,7 +2547,7 @@
   "scs": {
    "entry": "https://www.scs.gov.cn/pp/gkweb/core/web/ui/business/home/gkhome.html",
    "episode_cookie": "scs_episode",
-   "gw": "http://nexus-03f62220f883460783aedb8396693754.35281.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-eaa0d458a0d1453984ba8c9ee19bfab2.44349.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "scs.gov.cn",
     "www.scs.gov.cn",
@@ -2556,7 +2556,7 @@
     "dl.scs.gov.cn"
    ],
    "name": "国家公务员局",
-   "url": "http://nexus-03f62220f883460783aedb8396693754.35281.hyrl-sandbox.prod.woa.com:18888/pp/gkweb/core/web/ui/business/home/gkhome.html"
+   "url": "http://nexus-eaa0d458a0d1453984ba8c9ee19bfab2.44349.hyrl-sandbox.prod.woa.com:18888/pp/gkweb/core/web/ui/business/home/gkhome.html"
   },
   "statsgov": {
    "entry": "https://www.stats.gov.cn/",
