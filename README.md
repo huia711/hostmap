@@ -28,6 +28,28 @@ python3 /opt/hostmap/hostmap.py status
 python3 /opt/hostmap/hostmap.py down     # 还原 /etc/hosts 和证书
 ```
 
+## 不能用 root：装地址跟随程序（follow）
+
+没有 root 就装不了上面的转发（要改 `/etc/hosts` 和证书）。这时用 follow：站点还是用自己的沙盒地址，
+但程序替你盯着目录，站点换沙盒时自动跟上，你记的地址永远不变。不需要 root，不装证书，不改 `/etc/hosts`。
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/huia711/hostmap/main/install.sh | sh -s follow
+```
+
+装好后会列出每个站的固定地址 `http://127.0.0.1:8899/go/<站名>`，浏览器或脚本直接打开它，会 307 跳到该站当前的沙盒地址（
+地址栏随之变成沙盒地址，和不装工具时一样）。路径和参数会带上：`/go/ctrip/hotels/hotel/shanghai2?x=1`。
+
+```sh
+python3 ~/.hostmap/hostmap.py follow --status   # 进程、目录时间、各站固定地址
+python3 ~/.hostmap/hostmap.py follow --once     # 不常驻：只写一次 sites.json（自己脚本读）
+python3 ~/.hostmap/hostmap.py follow --stop
+```
+
+- 目录默认每 60 秒读一次（`--every`），站点换沙盒后约 3–5 分钟跟上（GitHub raw 有缓存）。读不到目录时沿用上一次的地址。
+- 端口被占用就加 `--port`；只监听 127.0.0.1。
+- 回合号和下面“直接用沙盒地址”一样：给沙盒地址设 `<站>_episode` cookie（名字在 `sites.json` 的 `episode_cookie`）。
+
 ## 不装工具：直接用沙盒地址
 
 `directory.json` 的 `sites` 里每个站有 `url`（入口的沙盒地址）和 `episode_cookie`。浏览器直接打开 `url` 即可，页面里的链接都留在这个地址上。要判分时，开题前给这个地址设 HttpOnly cookie：`<episode_cookie>=<回合号>`，需要时加 `bench_scope=<题号>`。站点换沙盒后地址会变，开题前重新读一次。
