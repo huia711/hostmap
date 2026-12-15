@@ -198,11 +198,20 @@ def follow_table(directory: dict) -> dict:
 
 
 def follow_target(table: dict, slug: str, rest: str = "", query: str = "") -> str | None:
-    """Where /go/SLUG/REST?QUERY points now; None when the table has no such site."""
+    """Where /go/SLUG/REST?QUERY points now; None when the table has no such site.
+
+    /go/SLUG alone is the site's entry, which is not always the root of its sandbox: the国家法律法规数据库 opens at
+    /index, 国家公务员局 at /pp/gkweb/....  A path after the slug is a path in the site, counted from the root of its
+    sandbox, so the links inside a page can be followed: /go/ctrip/hotels/hotel/shanghai2.
+    """
     site = (table.get("sites") or {}).get(slug)
     if not site:
         return None
-    return site["url"].rstrip("/") + "/" + rest.lstrip("/") + (("?" + query) if query else "")
+    tail = ("?" + query) if query else ""
+    if not rest.strip("/"):
+        return site["url"] + tail
+    parts = urllib.parse.urlsplit(site["url"])
+    return f"{parts.scheme}://{parts.netloc}/{rest.lstrip('/')}{tail}"
 
 
 def write_table(table: dict) -> Path:
