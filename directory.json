@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15 02:37:37",
+ "built": "2026-12-15 14:02:54",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -14,7 +14,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -96,7 +96,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -105,7 +105,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -151,7 +151,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -160,7 +160,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -178,7 +178,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -210,7 +210,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/book",
    "rewrites": [
     [
@@ -252,7 +252,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/c9",
    "rewrites": [
     [
@@ -303,7 +303,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -459,7 +459,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -505,7 +505,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -561,7 +561,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/fm",
    "rewrites": [
     [
@@ -644,7 +644,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/location/guangzhou",
    "rewrites": [
     [
@@ -732,7 +732,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/help",
    "rewrites": [
     [
@@ -865,7 +865,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -874,7 +874,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -883,7 +883,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -892,7 +892,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -952,7 +952,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -1086,7 +1086,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -1127,7 +1127,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/market",
    "rewrites": [
     [
@@ -1155,7 +1155,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/movie",
    "rewrites": [
     [
@@ -1169,7 +1169,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/music",
    "rewrites": [
     [
@@ -1426,7 +1426,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/read",
    "rewrites": [
     [
@@ -1513,7 +1513,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -1522,7 +1522,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
@@ -1559,7 +1559,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/site",
    "rewrites": [
     [
@@ -1679,7 +1679,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/time",
    "rewrites": [
     [
@@ -1942,7 +1942,7 @@
    "cookie_prefixes": [
     "douban"
    ],
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -2326,7 +2326,7 @@
   "douban": {
    "entry": "https://www.douban.com/",
    "episode_cookie": "douban_episode",
-   "gw": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "accounts.douban.com",
     "artist.douban.com",
@@ -2359,7 +2359,7 @@
     "www.douban.com"
    ],
    "name": "豆瓣",
-   "url": "http://nexus-cbce7210c4a74712a24497022d960db1.46045.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-081d4861d0734498b2c1ccf6da617c9f.41023.hyrl-sandbox.prod.woa.com:18888/"
   },
   "douyin": {
    "entry": "https://www.douyin.com/",
