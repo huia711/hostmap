@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15 16:29:46",
+ "built": "2026-12-15 16:38:15",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -422,7 +422,7 @@
    "cookie_prefixes": [
     "dianping"
    ],
-   "gw": "http://nexus-db31a3d7781b4775a921eec18c4bf78c.34169.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-53f82639fcca4914a54c76ba84468643.35811.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "dianping"
@@ -1647,7 +1647,7 @@
    "cookie_prefixes": [
     "dianping"
    ],
-   "gw": "http://nexus-db31a3d7781b4775a921eec18c4bf78c.34169.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-53f82639fcca4914a54c76ba84468643.35811.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "dianping"
@@ -1933,7 +1933,7 @@
    "cookie_prefixes": [
     "dianping"
    ],
-   "gw": "http://nexus-db31a3d7781b4775a921eec18c4bf78c.34169.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-53f82639fcca4914a54c76ba84468643.35811.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "dianping"
@@ -2314,14 +2314,14 @@
   "dianping": {
    "entry": "https://www.dianping.com/",
    "episode_cookie": "dianping_episode",
-   "gw": "http://nexus-db31a3d7781b4775a921eec18c4bf78c.34169.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-53f82639fcca4914a54c76ba84468643.35811.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.dianping.com",
     "t.dianping.com",
     "dianping.com"
    ],
    "name": "大众点评",
-   "url": "http://nexus-db31a3d7781b4775a921eec18c4bf78c.34169.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-53f82639fcca4914a54c76ba84468643.35811.hyrl-sandbox.prod.woa.com:18888/"
   },
   "douban": {
    "entry": "https://www.douban.com/",
