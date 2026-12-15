@@ -10,6 +10,9 @@ evaluation sandbox. Standard library only (Python 3.8+), run as root.
                                                Optional: without it the sandbox keeps one episode of its own
                                                (box-<random>, see status), enough for plain browsing.
     python3 hostmap.py check                   each site's entry page through the relay
+    python3 hostmap.py follow [--port 8899]    no root: keep reading the directory in the background and
+                                               serve one address per site that never changes,
+                                               http://127.0.0.1:8899/go/<slug> -> the site's sandbox now
     python3 hostmap.py status / down
 
 The directory (DIRECTORY below) lists every site's hosts and the gateway address of its current sandbox. It is
@@ -34,8 +37,10 @@ import ssl
 import subprocess
 import sys
 import time
+import threading
 import urllib.parse
 import urllib.request
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -153,9 +158,10 @@ def start_relay() -> int:
 
 
 def fetch_directory(url: str) -> dict:
-    req = urllib.request.Request(url, headers={"Cache-Control": "no-cache", "User-Agent": "hostmap"})
+    # a path or file:// first: urllib.request.Request raises "unknown url type" on a plain path
     if url.startswith("file://") or os.path.exists(url):
         return json.loads(Path(url[7:] if url.startswith("file://") else url).read_text("utf-8"))
+    req = urllib.request.Request(url, headers={"Cache-Control": "no-cache", "User-Agent": "hostmap"})
     return json.loads(WITH_PROXY.open(req, timeout=30).read())
 
 
@@ -163,6 +169,208 @@ def default_round() -> dict:
     """Without a round call, this sandbox still gets its own episode (box-<random>): what someone browses here (a
     login, a favourite, a cart) stays apart from every other sandbox, and survives until a round is set."""
     return {"episode": "box-" + os.urandom(4).hex(), "scope": "", "flags": {}}
+
+
+#: follow mode (no root). An evaluation that cannot install the relay (no root, so no /etc/hosts and no local root
+#: certificate) opens the sites by their sandbox addresses, and those change whenever a site moves to another
+#: sandbox. `hostmap.py follow` reads the directory every --every seconds, keeps the current table in sites.json,
+#: and serves one address per site that never changes, http://127.0.0.1:8899/go/<slug>, redirecting to wherever the
+#: site is now: the same auto-update as the relay, without root, a certificate or /etc/hosts.
+FOLLOW_PORT = int(os.environ.get("HOSTMAP_FOLLOW_PORT", "8899"))
+
+
+def state_dir() -> Path:
+    """Where follow mode keeps sites.json and its pid: next to this file when that is writable (/opt/hostmap after
+    install.sh), else ~/.hostmap."""
+    value = os.environ.get("HOSTMAP_STATE")
+    path = Path(value).expanduser() if value else (HERE if os.access(HERE, os.W_OK) else Path.home() / ".hostmap")
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
+def follow_table(directory: dict) -> dict:
+    """What an evaluation needs to open each site by its sandbox address: slug -> the address it has now, its name
+    and its round cookie. A site the directory lists without an address is left out."""
+    sites = {slug: {"name": s.get("name") or slug, "url": s["url"], "entry": s.get("entry") or "",
+                    "episode_cookie": s.get("episode_cookie") or "", "hosts": list(s.get("hosts") or [])}
+             for slug, s in sorted((directory.get("sites") or {}).items()) if s.get("url")}
+    return {"built": directory.get("built"), "fetched": time.strftime("%Y-%m-%d %H:%M:%S"), "sites": sites}
+
+
+def follow_target(table: dict, slug: str, rest: str = "", query: str = "") -> str | None:
+    """Where /go/SLUG/REST?QUERY points now; None when the table has no such site."""
+    site = (table.get("sites") or {}).get(slug)
+    if not site:
+        return None
+    return site["url"].rstrip("/") + "/" + rest.lstrip("/") + (("?" + query) if query else "")
+
+
+def write_table(table: dict) -> Path:
+    path = state_dir() / "sites.json"
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(table, ensure_ascii=False, indent=1), "utf-8")
+    os.replace(tmp, path)
+    return path
+
+
+def follow_pid() -> int | None:
+    try:
+        pid = int((state_dir() / "follow.pid").read_text())
+        os.kill(pid, 0)
+        return pid
+    except (OSError, ValueError):
+        return None
+
+
+class FollowHandler(BaseHTTPRequestHandler):
+    """/go/<slug>/<path> -> where the site is now (307, so a POST stays a POST); /sites.json and /status for a
+    script; / lists the fixed addresses. Bound to 127.0.0.1."""
+    protocol_version = "HTTP/1.1"
+    server_version = "hostmap-follow"
+
+    def log_message(self, fmt, *args) -> None:
+        if os.environ.get("HOSTMAP_FOLLOW_LOG"):
+            sys.stderr.write("%s %s\n" % (self.address_string(), fmt % args))
+
+    def reply(self, status: int, body: bytes, kind: str = "application/json; charset=utf-8", **headers) -> None:
+        self.send_response(status)
+        self.send_header("Content-Type", kind)
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        for key, value in headers.items():
+            self.send_header(key.replace("_", "-"), value)
+        self.end_headers()
+        if self.command != "HEAD":
+            self.wfile.write(body)
+
+    def do_GET(self) -> None:
+        table = self.server.state["table"]
+        parts = urllib.parse.urlsplit(self.path)
+        path = parts.path
+        if path in ("/sites.json", "/directory.json"):
+            return self.reply(200, json.dumps(table, ensure_ascii=False, indent=1).encode())
+        if path in ("/status", "/__hostmap/health"):
+            return self.reply(200, json.dumps({"mode": "follow", "pid": os.getpid(), "built": table.get("built"),
+                                               "fetched": table.get("fetched"),
+                                               "sites": len(table.get("sites") or {}),
+                                               "errors": self.server.state.get("errors", 0)}).encode())
+        if path == "/":
+            rows = "".join(f"<tr><td>{s['name']}</td><td><a href='/go/{slug}'>/go/{slug}</a></td>"
+                           f"<td>{s['url']}</td></tr>" for slug, s in (table.get("sites") or {}).items())
+            html = ("<!doctype html><meta charset=utf-8><title>hostmap follow</title>"
+                    f"<p>directory {table.get('built')} (read {table.get('fetched')})</p>"
+                    f"<table border=1 cellpadding=4>{rows}</table>")
+            return self.reply(200, html.encode(), "text/html; charset=utf-8")
+        if path.startswith("/go/"):
+            slug, _, rest = path[4:].partition("/")
+            target = follow_target(table, urllib.parse.unquote(slug), rest, parts.query)
+            if target:
+                return self.reply(307, b"", "text/plain", Location=target)
+            known = ", ".join(sorted(table.get("sites") or {}))
+            return self.reply(404, f"no site {slug!r} in the directory; known: {known}".encode(), "text/plain")
+        self.reply(404, b"hostmap follow: /go/<slug>, /sites.json, /status", "text/plain")
+
+    do_HEAD = do_GET
+    do_POST = do_GET
+    do_PUT = do_GET
+    do_DELETE = do_GET
+
+
+class FollowServer(ThreadingHTTPServer):
+    daemon_threads = True
+    allow_reuse_address = True
+
+    def __init__(self, address, state: dict):
+        self.state = state
+        super().__init__(address, FollowHandler)
+
+
+def follow_refresh(state: dict, url: str) -> bool:
+    """Read the directory once; an unreadable directory keeps the table we have (the sites answer meanwhile)."""
+    try:
+        table = follow_table(fetch_directory(url))
+    except Exception as exc:  # noqa: BLE001 - tried again next round
+        state["errors"] = state.get("errors", 0) + 1
+        state["last_error"] = f"{type(exc).__name__}: {str(exc)[:200]}"
+        return False
+    if not table["sites"]:
+        state["errors"] = state.get("errors", 0) + 1
+        state["last_error"] = "a directory without addresses"
+        return False
+    before = {k: v["url"] for k, v in (state["table"].get("sites") or {}).items()}
+    moved = sorted(k for k, v in table["sites"].items() if before.get(k) not in (None, v["url"]))
+    state["table"] = table
+    write_table(table)
+    if moved:
+        print(f"{table['fetched']}: new address for {', '.join(moved)}", flush=True)
+    return True
+
+
+def follow_start(a, url: str) -> None:
+    """Start the daemon in its own session and print the fixed addresses once it answers."""
+    running = follow_pid()
+    if running:
+        os.kill(running, signal.SIGTERM)
+        time.sleep(0.5)
+    out = open(state_dir() / "follow.out", "a")
+    argv = [sys.executable, "-u", str(Path(__file__).resolve()), "follow", "--foreground",
+            "--port", str(a.port), "--every", str(a.every)] + (["--directory", a.directory] if a.directory else [])
+    proc = subprocess.Popen(argv, stdout=out, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+                            start_new_session=True, cwd=str(state_dir()))
+    status = None
+    for _ in range(80):
+        try:
+            status = json.loads(NO_PROXY.open(f"http://127.0.0.1:{a.port}/status", timeout=5).read())
+            break
+        except OSError:
+            time.sleep(0.25)
+    if status is None:
+        raise SystemExit("follow did not come up: " + (state_dir() / "follow.out").read_text()[-800:])
+    table = json.loads(NO_PROXY.open(f"http://127.0.0.1:{a.port}/sites.json", timeout=10).read())
+    print(f"{status['sites']} sites (directory {status['built']}); follow pid {proc.pid}, reading it every "
+          f"{a.every:.0f} s. These addresses stay the same when a site moves to another sandbox:")
+    print("".join(f"  {slug:<26} http://127.0.0.1:{a.port}/go/{slug}\n" for slug in table["sites"]), end="")
+
+
+def cmd_follow(a) -> None:
+    url = a.directory or DIRECTORY
+    if a.stop:
+        pid = follow_pid()
+        if pid:
+            os.kill(pid, signal.SIGTERM)
+        print("follow stopped" if pid else "follow was not running")
+        return
+    if a.status:
+        table_file = state_dir() / "sites.json"
+        table = json.loads(table_file.read_text("utf-8")) if table_file.exists() else {}
+        print(json.dumps({"pid": follow_pid(), "port": a.port, "built": table.get("built"),
+                          "fetched": table.get("fetched"),
+                          "sites": {k: f"http://127.0.0.1:{a.port}/go/{k}" for k in (table.get("sites") or {})}},
+                         ensure_ascii=False, indent=1))
+        return
+    state = {"table": {"sites": {}}, "errors": 0}
+    if a.once:
+        if not follow_refresh(state, url):
+            raise SystemExit(f"cannot read the directory {url}: {state.get('last_error')}")
+        table = state["table"]
+        print(f"{len(table['sites'])} sites, directory {table.get('built')} -> {state_dir() / 'sites.json'}")
+        print("".join(f"  {slug:<26} {s['url']}\n" for slug, s in table["sites"].items()), end="")
+        return
+    if not a.foreground:
+        return follow_start(a, url)
+    (state_dir() / "follow.pid").write_text(str(os.getpid()))
+    if not follow_refresh(state, url):
+        raise SystemExit(f"cannot read the directory {url}: {state.get('last_error')}")
+    try:
+        server = FollowServer(("127.0.0.1", a.port), state)
+    except OSError as exc:
+        raise SystemExit(f"cannot listen on 127.0.0.1:{a.port} ({exc}); another port: follow --port NNNN")
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    print(f"follow: {len(state['table']['sites'])} sites on 127.0.0.1:{a.port}/go/<slug> pid {os.getpid()}", flush=True)
+    signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))
+    while True:
+        time.sleep(a.every)
+        follow_refresh(state, url)
 
 
 def cmd_up(a) -> None:
@@ -287,6 +495,15 @@ def main() -> None:
     p.add_argument("--scope", default="")
     p.add_argument("--flags", action="append", default=[])
     p.set_defaults(fn=cmd_round)
+    p = sub.add_parser("follow")
+    p.add_argument("--directory", default="", help="site directory URL or file (default: the published one)")
+    p.add_argument("--port", type=int, default=FOLLOW_PORT)
+    p.add_argument("--every", type=float, default=60.0, help="seconds between two reads of the directory")
+    p.add_argument("--once", action="store_true", help="write sites.json once and exit, no daemon")
+    p.add_argument("--foreground", action="store_true")
+    p.add_argument("--status", action="store_true")
+    p.add_argument("--stop", action="store_true")
+    p.set_defaults(fn=cmd_follow)
     p = sub.add_parser("check")
     p.add_argument("--sites", default="")
     p.set_defaults(fn=cmd_check)
