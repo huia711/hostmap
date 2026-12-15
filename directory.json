@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16 04:49:30",
+ "built": "2026-12-16 05:05:35",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -344,7 +344,7 @@
    "cookie_prefixes": [
     "cqvip"
    ],
-   "gw": "http://nexus-c59054b041e648e383122b7b8977f4be.32951.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-70c4e80b8e064db9bb80e45017ef1b67.38617.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "cqvip"
@@ -528,7 +528,7 @@
    "cookie_prefixes": [
     "cqvip"
    ],
-   "gw": "http://nexus-c59054b041e648e383122b7b8977f4be.32951.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-70c4e80b8e064db9bb80e45017ef1b67.38617.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "cqvip"
@@ -847,7 +847,7 @@
    "cookie_prefixes": [
     "cqvip"
    ],
-   "gw": "http://nexus-c59054b041e648e383122b7b8977f4be.32951.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-70c4e80b8e064db9bb80e45017ef1b67.38617.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "cqvip"
@@ -1915,7 +1915,7 @@
    "cookie_prefixes": [
     "cqvip"
    ],
-   "gw": "http://nexus-c59054b041e648e383122b7b8977f4be.32951.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-70c4e80b8e064db9bb80e45017ef1b67.38617.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "cqvip"
@@ -2267,7 +2267,7 @@
   "cqvip": {
    "entry": "https://www.cqvip.com/",
    "episode_cookie": "cqvip_episode",
-   "gw": "http://nexus-c59054b041e648e383122b7b8977f4be.32951.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-70c4e80b8e064db9bb80e45017ef1b67.38617.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.cqvip.com",
     "cqvip.com",
@@ -2275,7 +2275,7 @@
     "image.cqvip.com"
    ],
    "name": "维普",
-   "url": "http://nexus-c59054b041e648e383122b7b8977f4be.32951.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-70c4e80b8e064db9bb80e45017ef1b67.38617.hyrl-sandbox.prod.woa.com:18888/"
   },
   "ctrip": {
    "entry": "https://www.ctrip.com/",
