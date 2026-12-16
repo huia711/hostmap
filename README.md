@@ -1,6 +1,26 @@
 # hostmap
 
-## Search 常驻站点
+## Search 原网址访问
+
+在已授权的 Mac 或 Linux 评测机上运行。需要 Python 3.10 或更高版本。
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/huia711/hostmap/main/install.sh | sh -s ags-auto
+```
+
+使用弹出的独立浏览器，从列表选择站点或输入原网址。此浏览器只连接测试环境。普通 Chrome 的访问方式不变。
+每站第一次打开时自动申请回合。评测完成后关闭窗口，自动清理回合。
+无需 root、手填 Token、修改 hosts 或安装系统证书。未接入授权服务的机器会在启动前停止，请由评测平台管理员配置该账号。
+
+```sh
+~/.hostmap/auto/search                      # 再次打开
+~/.hostmap/auto/search zhihu                # 指定单站
+~/.hostmap/auto/search --check              # 无界面自检
+```
+
+自动化框架在安装目录的 Python 环境中导入 `ags_browser.search_browser`。在上下文内操作、读回与判分。无桌面的 Linux 安装后默认自检。
+
+## Search 固定本机地址
 
 在可信评测机上安装一次，需要 Python 3.10 或更高版本。
 
