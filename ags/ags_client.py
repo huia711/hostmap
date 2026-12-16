@@ -131,6 +131,10 @@ class Handler(BaseHTTPRequestHandler):
             ctype=res.getheader('Content-Type','').lower()
             if ctype.startswith(TEXT) and res.getheader("Content-Encoding","identity")=="identity":
                 data=ags_transport.rewrite(data,origin,host)
+                # The recorded city and mobile bundles select their beta API on *.localhost.
+                if slug == "dianping" and "javascript" in ctype:
+                    data = data.replace(b'beta:"m.51ping.com"', b'beta:location.host+"/ext/m.dianping.com"')
+                    data = data.replace(b'https://w.51ping.com',origin.encode()).replace(b'//w.51ping.com',b'//'+host.encode())
                 if slug=='amap' and origin.startswith('http:') and path in ('/amap-jsapi/maps.js','/_amap/webapi/maps','/_amap/jsvc/mapsplugincdn','/_amap/webapi/mapsplugin','/_amap/jsvc/mapsplugin'):
                     data=data.replace(b',"https",',b',"http",')
         except (OSError,ValueError,http.client.HTTPException):
