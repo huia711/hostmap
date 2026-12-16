@@ -47,5 +47,3 @@ def widen_cookie(value: str, domain: str | None) -> str:
     if not domain:
         return value
     return COOKIE_DOMAIN.sub("", value) + "; Domain=" + domain
-
-
