@@ -105,7 +105,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_error(404)
         entry=app.hosts[host]
         slug=entry['slug']
-        origin=('https://' if isinstance(self.connection,ssl.SSLSocket) else 'http://')+host
+        https = isinstance(self.connection,ssl.SSLSocket) or getattr(self.server,'test_https',False)
+        origin=('https://' if https else 'http://')+host
         if self.command not in ('GET','HEAD','OPTIONS') and (self.headers.get("Sec-Fetch-Site")=="cross-site" or
                 self.headers.get("Origin",origin)!=origin):
             return self.send_error(403)
