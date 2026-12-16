@@ -1,5 +1,21 @@
 # hostmap
 
+## Search 常驻站点
+
+在可信评测机上安装一次，需要 Python 3.10 或更高版本。
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/huia711/hostmap/main/install.sh | sh -s ags
+python3 ~/.hostmap/ags/ags.pyz --list
+```
+
+评测框架开题后通过私有管道启动客户端。浏览器打开 `http://127.0.0.1:8899/go/<站名>`。
+每个站有自己的本机域名，网址中的路径与查询参数会保留。使用 `--port` 可调整端口。
+原域名模式用 `--source`，在隔离的测试浏览器内配置启动时返回的域名映射和临时 CA。
+安装包只含客户端和公开站名，不含实例凭据。运行时不拉取地址目录。
+
+## 旧版地址目录模式
+
 在评测沙盒里用源站地址（如 `https://www.zhihu.com/`）打开 web_replica 的复刻网站。
 
 ## 安装（每台评测沙盒一次，需要 root）
