@@ -150,6 +150,63 @@ a:hover,a:focus{border-color:#127573;background:#f3fffc}small{display:block}</st
 <section>""" + links + "</section></html>"
 
 
+def initial_link(history, sites):
+    """Only a brand-new, known test link may be retried. Never resubmit forms."""
+    entries = history.get("entries", [])
+    if len(entries) != 1 or history.get("currentIndex") != 0:
+        return None
+    entry = entries[0]
+    if entry.get("transitionType") != "link":
+        return None
+    target = entry.get("url", "")
+    try:
+        parsed = urlsplit(target)
+        if (parsed.scheme not in ("http", "https") or parsed.username is not None
+                or parsed.password is not None
+                or parsed.port not in (None, 443 if parsed.scheme == "https" else 80)
+                or CATALOG["hosts"].get(parsed.hostname, {}).get("slug") not in sites):
+            return None
+    except ValueError:
+        return None
+    return target
+
+
+async def recover_first_link(page, sites, errors):
+    # Chromium can start a modifier/middle click before attaching the new target.
+    # The restricted resolver then produces an error document with no route event.
+    # A new GET after attachment goes through the ordinary AGS route and checks.
+    try:
+        cdp = await page.context.new_cdp_session(page)
+        try:
+            history = await cdp.send("Page.getNavigationHistory")
+        finally:
+            await cdp.detach()
+        target = initial_link(history, sites)
+        if target and not page.is_closed() and page.url.startswith("chrome-error://"):
+            # Replace the native error immediately, even if the first authorization is slow.
+            opening = START + "opening/" + urlsplit(target).hostname
+            await page.goto(opening, wait_until="domcontentloaded", timeout=10000)
+            if not page.is_closed() and page.url == opening:
+                await page.goto(target, wait_until="commit", timeout=90000)
+    except Exception as exc:
+        if not page.is_closed() and page.url.startswith(("chrome-error://", START+"opening/")):
+            errors.add("first-link:"+type(exc).__name__)
+
+
+def watch_new_page(page, session):
+    # One shot per tab, including targets announced as about:blank first.
+    def initial(frame):
+        if frame != page.main_frame or frame.url in ("", "about:blank"):
+            return
+        page.remove_listener("framenavigated", initial)
+        if frame.url.startswith("chrome-error://"):
+            task = asyncio.create_task(recover_first_link(page, session.sites, session.errors))
+            session.recoveries.add(task)
+            task.add_done_callback(session.recoveries.discard)
+    page.on("framenavigated", initial)
+    initial(page.main_frame)
+
+
 class Session:
     def __init__(self, sites, scope="", on_open=None):
         self.sites = tuple(sites)
@@ -157,6 +214,7 @@ class Session:
         self.on_open = on_open
         self.rounds = {}
         self.pending = {}
+        self.recoveries = set()
         self.blocked = set()
         self.errors = set()
         self.limit = asyncio.Semaphore(32)
@@ -173,7 +231,14 @@ class Session:
             raise ValueError("Unlisted site")
         if site not in self.pending:
             self.pending[site]=asyncio.create_task(self._open(site))
-        return await asyncio.shield(self.pending[site])
+        task = self.pending[site]
+        try:
+            return await asyncio.shield(task)
+        except Exception:
+            # A transient provider failure must not poison future reloads.
+            if self.pending.get(site) is task:
+                self.pending.pop(site, None)
+            raise
 
     async def handle(self, route):
         request = route.request
@@ -181,6 +246,13 @@ class Session:
             url = urlsplit(request.url)
             if request.url==START:
                 return await route.fulfill(status=200,content_type="text/html; charset=utf-8",body=home_page(self.sites))
+            if request.url.startswith(START + "opening/"):
+                host = url.path.removeprefix("/opening/")
+                if CATALOG["hosts"].get(host,{}).get("slug") in self.sites:
+                    message = ("<!doctype html><meta charset=utf-8><title>正在打开评测站点</title>"
+                               "<body style='font:16px system-ui;color:#356176;margin:12vh 10%'>"
+                               "正在连接评测站点 " + html.escape(host) + "…</body>")
+                    return await route.fulfill(status=200,content_type="text/html; charset=utf-8",body=message)
             site=CATALOG["hosts"].get(url.hostname,{}).get("slug")
             if (site not in self.sites or url.scheme not in ("http","https") or url.username or url.password
                     or url.port not in (None,443 if url.scheme=="https" else 80)):
@@ -221,6 +293,8 @@ class Session:
                 pass
 
     async def close(self):
+        if self.recoveries:
+            await asyncio.gather(*self.recoveries, return_exceptions=True)
         await asyncio.gather(*self.pending.values(),return_exceptions=True)
         rounds=list(self.rounds.values())
         results=await asyncio.gather(*(r.close() for r in rounds),return_exceptions=True)
@@ -248,6 +322,7 @@ async def search_browser(sites=None, scope="", *, headless=True, on_open=None):
                          service_workers="block",accept_downloads=False,viewport=None)
                 await ctx.route("**/*",session.handle)
                 await ctx.route_web_socket("**/*",lambda ws:ws.close())
+                ctx.on("page", lambda page: watch_new_page(page,session))
                 yield ctx,session
             finally:
                 await browser.close()
