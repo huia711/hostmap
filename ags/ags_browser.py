@@ -256,6 +256,8 @@ class Session:
             site=CATALOG["hosts"].get(url.hostname,{}).get("slug")
             if (site not in self.sites or url.scheme not in ("http","https") or url.username or url.password
                     or url.port not in (None,443 if url.scheme=="https" else 80)):
+                if url.hostname not in self.blocked:
+                    print("外网隔离拦截",url.hostname,request.resource_type,file=sys.stderr,flush=True)
                 self.blocked.add(url.hostname)
                 return await route.abort("blockedbyclient")
             if url.scheme=="http" and request.is_navigation_request() and request.method=="GET":
@@ -270,6 +272,8 @@ class Session:
                 dest=urlsplit(location)
                 if (dest.scheme not in ("http","https") or dest.username or dest.password or
                         CATALOG["hosts"].get(dest.hostname,{}).get("slug")!=site):
+                    if dest.hostname not in self.blocked:
+                        print("外网隔离拦截跳转",dest.hostname,request.resource_type,file=sys.stderr,flush=True)
                     self.blocked.add(dest.hostname)
                     return await route.abort("blockedbyclient")
                 if request.is_navigation_request() and (request.method=="GET" or reply["status"] in (301,302,303)):
@@ -281,14 +285,20 @@ class Session:
                         return await route.abort("blockedbyclient")
                 else:
                     return await route.abort("blockedbyclient")
+            if not any(k.lower()=="x-search-backend" and v=="AGS" for k,v in reply["headers"].items()):
+                raise RuntimeError("代理未能连接 AGS")
             return await route.fulfill(**reply)
         except Exception as exc:
             if type(exc).__name__ != "TargetClosedError":
                 cause = str(exc) if str(exc) in {"Unexpected upstream encoding","代理未能连接 AGS"} else type(exc).__name__
-                self.errors.add((urlsplit(request.url).hostname or "unknown")+":"+request.resource_type+":"+cause)
+                label=(urlsplit(request.url).hostname or "unknown")+":"+request.resource_type+":"+cause
+                if label not in self.errors:
+                    print("AGS 转发失败", label, file=sys.stderr, flush=True)
+                self.errors.add(label)
             try:
                 await route.fulfill(status=502,content_type="text/plain; charset=utf-8",
-                                    body="评测站点暂不可用，请检查 AGS 授权服务和回合状态。")
+                                    headers={"X-Search-Error":"ags-unavailable","Cache-Control":"no-store"},
+                                    body="AGS 转发失败（502）。外网已隔离，请检查授权服务和回合状态。")
             except Exception:
                 pass
 
@@ -313,12 +323,13 @@ async def search_browser(sites=None, scope="", *, headless=True, on_open=None):
     session = Session(sites,scope,on_open)
     try:
         async with async_playwright() as pw:
-            # All test data is supplied through Playwright's mock routing, including popups.
+            # AGS requests use the broker socket outside Chrome. Keep the browser
+            # offline even before routing attaches or if a controller loses its routes.
             browser=await pw.chromium.launch(executable_path=chrome_path(),headless=headless,
                 args=["--host-resolver-rules=MAP * ~NOTFOUND","--disable-background-networking",
                       "--disable-dev-shm-usage","--disable-quic"])
             try:
-                ctx=await browser.new_context(locale="zh-CN",timezone_id="Asia/Shanghai",
+                ctx=await browser.new_context(offline=True,locale="zh-CN",timezone_id="Asia/Shanghai",
                          service_workers="block",accept_downloads=False,viewport=None)
                 await ctx.route("**/*",session.handle)
                 await ctx.route_web_socket("**/*",lambda ws:ws.close())
@@ -343,6 +354,7 @@ async def run(args):
     if args.scope and len(sites)!=1:
         raise RuntimeError("带题号时需指定站名")
     async with search_browser(sites,args.scope,headless=args.check,on_open=opened) as (ctx,session):
+        print("外网隔离已开启。评测浏览器仅通过 AGS 访问已接入站点。", flush=True)
         if args.check:
             lock=asyncio.Semaphore(3)
             async def check(s):
