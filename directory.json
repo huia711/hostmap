@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19 10:41:37",
+ "built": "2026-12-20 00:25:11",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -224,7 +224,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -266,7 +266,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -353,7 +353,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/cruise",
    "rewrites": [
     [
@@ -381,7 +381,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -395,7 +395,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "ctrip"
@@ -491,7 +491,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -537,7 +537,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/flights",
    "rewrites": [
     [
@@ -575,7 +575,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -621,7 +621,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -760,7 +760,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/hotels",
    "rewrites": [
     [
@@ -792,7 +792,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -901,7 +901,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -961,7 +961,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1035,7 +1035,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1077,7 +1077,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "ctrip"
@@ -1141,7 +1141,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1183,7 +1183,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/my",
    "rewrites": [
     [
@@ -1284,7 +1284,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1339,7 +1339,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1531,7 +1531,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1707,7 +1707,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/trains",
    "rewrites": [
     [
@@ -1721,7 +1721,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1772,7 +1772,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/vacations",
    "rewrites": [
     [
@@ -1924,7 +1924,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "ctrip"
@@ -2161,7 +2161,7 @@
    "cookie_prefixes": [
     "ctrip"
    ],
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "/you",
    "rewrites": [
     [
@@ -2280,7 +2280,7 @@
   "ctrip": {
    "entry": "https://www.ctrip.com/",
    "episode_cookie": "ctrip_episode",
-   "gw": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "bus.ctrip.com",
     "car.ctrip.com",
@@ -2309,7 +2309,7 @@
     "you.ctrip.com"
    ],
    "name": "携程旅行",
-   "url": "http://nexus-f665642d164e4ba4ad9ee85abb3ad93c.43885.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-d99195409f484c348118b1ce77e790e4.46209.hyrl-sandbox.prod.woa.com:18888/"
   },
   "dianping": {
    "entry": "https://www.dianping.com/",
