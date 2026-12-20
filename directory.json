@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20 00:25:11",
+ "built": "2026-12-20 10:34:39",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -294,7 +294,7 @@
    "cookie_prefixes": [
     "ccgp"
    ],
-   "gw": "http://nexus-9660d8ebceaf4e93a7def698469a7a03.41539.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-e656e4fefa3546a78b94c4ec57cae99f.45927.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "ccgp"
@@ -778,7 +778,7 @@
    "cookie_prefixes": [
     "ccgp"
    ],
-   "gw": "http://nexus-9660d8ebceaf4e93a7def698469a7a03.41539.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-e656e4fefa3546a78b94c4ec57cae99f.45927.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1408,7 +1408,7 @@
    "cookie_prefixes": [
     "ccgp"
    ],
-   "gw": "http://nexus-9660d8ebceaf4e93a7def698469a7a03.41539.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-e656e4fefa3546a78b94c4ec57cae99f.45927.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1481,7 +1481,7 @@
    "cookie_prefixes": [
     "ccgp"
    ],
-   "gw": "http://nexus-9660d8ebceaf4e93a7def698469a7a03.41539.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-e656e4fefa3546a78b94c4ec57cae99f.45927.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "ccgp"
@@ -1906,7 +1906,7 @@
    "cookie_prefixes": [
     "ccgp"
    ],
-   "gw": "http://nexus-9660d8ebceaf4e93a7def698469a7a03.41539.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-e656e4fefa3546a78b94c4ec57cae99f.45927.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "ccgp"
@@ -2253,7 +2253,7 @@
   "ccgp": {
    "entry": "https://www.ccgp.gov.cn/",
    "episode_cookie": "ccgp_episode",
-   "gw": "http://nexus-9660d8ebceaf4e93a7def698469a7a03.41539.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-e656e4fefa3546a78b94c4ec57cae99f.45927.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.ccgp.gov.cn",
     "ccgp.gov.cn",
@@ -2262,7 +2262,7 @@
     "htgs.ccgp.gov.cn"
    ],
    "name": "中国政府采购网",
-   "url": "http://nexus-9660d8ebceaf4e93a7def698469a7a03.41539.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-e656e4fefa3546a78b94c4ec57cae99f.45927.hyrl-sandbox.prod.woa.com:18888/"
   },
   "cqvip": {
    "entry": "https://www.cqvip.com/",
