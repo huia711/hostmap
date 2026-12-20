@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20 10:54:51",
+ "built": "2026-12-20 15:35:32",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -109,6 +109,15 @@
    "prefix": "",
    "rewrites": [],
    "slug": "douban"
+  },
+  "auth.pkulaw.com": {
+   "cookie_prefixes": [
+    "pkulaw"
+   ],
+   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "pkulaw"
   },
   "baokao.offcn.com": {
    "cookie_prefixes": [
@@ -1059,6 +1068,20 @@
    ],
    "slug": "anjuke"
   },
+  "login.pkulaw.com": {
+   "cookie_prefixes": [
+    "pkulaw"
+   ],
+   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [
+    [
+     "^/.*$",
+     "/login"
+    ]
+   ],
+   "slug": "pkulaw"
+  },
   "lpt.liepin.com": {
    "cookie_prefixes": [
     "liepin"
@@ -1591,6 +1614,15 @@
    "prefix": "",
    "rewrites": [],
    "slug": "bilibili"
+  },
+  "static.pkulaw.com": {
+   "cookie_prefixes": [
+    "pkulaw"
+   ],
+   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "prefix": "",
+   "rewrites": [],
+   "slug": "pkulaw"
   },
   "stockpage.10jqka.com.cn": {
    "cookie_prefixes": [
@@ -2538,8 +2570,11 @@
    "episode_cookie": "pkulaw_episode",
    "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
+    "www.pkulaw.com",
     "pkulaw.com",
-    "www.pkulaw.com"
+    "static.pkulaw.com",
+    "auth.pkulaw.com",
+    "login.pkulaw.com"
    ],
    "name": "北大法宝",
    "url": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888/"
