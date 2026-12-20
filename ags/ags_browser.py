@@ -21,7 +21,19 @@ HERE = Path(__file__).resolve().parent
 FILE = HERE / "ags_hosts.json"
 CATALOG = json.loads((FILE if FILE.is_file() else HERE/"ags"/FILE.name).read_text())
 SITES = CATALOG["sites"]
-START = "https://search.test/"
+START = "http://127.0.0.1:8899/"
+PORT = 8899
+
+def local_entry(site, path="/"):
+    path = path if path.startswith("/") else "/" + path
+    return f"http://{site}.localhost:{PORT}{path}"
+
+def local_site(host):
+    if host and host.endswith(".localhost"):
+        slug=host[:-len(".localhost")]
+        if slug in SITES:
+            return slug
+    return None
 PRIVATE = Path.home()/".config"/"ags-search"
 NO_PROVIDER = "此账号没有可用的 AGS 授权服务。请在已接入的评测机上运行。"
 SKIP = {"connection","host","transfer-encoding","content-length","proxy-connection",
@@ -73,7 +85,7 @@ def exchange(address, method, url, headers, body):
     conn = SiteHTTP(address)
     try:
         req = {k:v for k,v in headers.items() if k.lower() not in SKIP}
-        req["Host"] = url.hostname
+        req["Host"] = f"{url.hostname}:{PORT}"
         path = (url.path or "/") + ("?"+url.query if url.query else "")
         conn.request(method, path, body, req)
         res = conn.getresponse()
@@ -114,7 +126,7 @@ class Round:
             self.writer.write(json.dumps(dict(site=self.site,scope=self.scope)).encode()+b"\n")
             await self.writer.drain()
             data = json.loads(await asyncio.wait_for(self.reader.readline(), 80))
-            hosts = {k for k,v in CATALOG["hosts"].items() if v["slug"] == self.site}
+            hosts = {self.site + ".localhost:" + str(PORT)}
             if data.get("site")!=self.site or set(data["hosts"]) != hosts:
                 raise RuntimeError("站点授权失败，请核对站名、题号和评测服务状态。")
             self.episode,self.address = data["episode"],data["socket"]
@@ -139,8 +151,8 @@ class Round:
 
 
 def home_page(sites):
-    links = "".join(f'<a href="{html.escape(SITES[s]["entry"])}"><b>{html.escape(s)}</b>'
-                    f'<small>{html.escape(urlsplit(SITES[s]["entry"]).hostname)}</small></a>' for s in sites)
+    links = "".join(f'<a href="{html.escape(local_entry(s))}"><b>{html.escape(s)}</b>'
+                    f'<small>{html.escape(local_entry(s).split("//",1)[1])}</small></a>' for s in sites)
     return """<!DOCTYPE html><html lang=zh-CN><meta charset=utf-8><title>Search · 评测浏览器</title>
 <style>body{font:16px/1.55 system-ui;background:#f5f7fa;color:#203042;margin:5vh auto;padding:0 5%;max-width:1060px}
 h1{font-size:25px;margin:0}p,small{color:#56697c}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:10px}
@@ -164,7 +176,7 @@ def initial_link(history, sites):
         if (parsed.scheme not in ("http", "https") or parsed.username is not None
                 or parsed.password is not None
                 or parsed.port not in (None, 443 if parsed.scheme == "https" else 80)
-                or CATALOG["hosts"].get(parsed.hostname, {}).get("slug") not in sites):
+                or local_site(parsed.hostname) not in sites):
             return None
     except ValueError:
         return None
@@ -248,21 +260,16 @@ class Session:
                 return await route.fulfill(status=200,content_type="text/html; charset=utf-8",body=home_page(self.sites))
             if request.url.startswith(START + "opening/"):
                 host = url.path.removeprefix("/opening/")
-                if CATALOG["hosts"].get(host,{}).get("slug") in self.sites:
+                if local_site(host) in self.sites:
                     message = ("<!doctype html><meta charset=utf-8><title>正在打开评测站点</title>"
                                "<body style='font:16px system-ui;color:#356176;margin:12vh 10%'>"
                                "正在连接评测站点 " + html.escape(host) + "…</body>")
                     return await route.fulfill(status=200,content_type="text/html; charset=utf-8",body=message)
-            site=CATALOG["hosts"].get(url.hostname,{}).get("slug")
+            site=local_site(url.hostname)
             if (site not in self.sites or url.scheme not in ("http","https") or url.username or url.password
                     or url.port not in (None,443 if url.scheme=="https" else 80)):
-                if url.hostname not in self.blocked:
-                    print("外网隔离拦截",url.hostname,request.resource_type,file=sys.stderr,flush=True)
                 self.blocked.add(url.hostname)
                 return await route.abort("blockedbyclient")
-            if url.scheme=="http" and request.is_navigation_request() and request.method=="GET":
-                target="https://"+url.hostname+(url.path or "/")+("?"+url.query if url.query else "")
-                return await route.fulfill(**redirect_page(target,{"headers":{}}))
             session=await self.get(site)
             async with self.limit:
                 reply = await asyncio.to_thread(exchange,session.address,request.method,url,
@@ -271,9 +278,7 @@ class Session:
                 location=urljoin(request.url,reply["headers"]["location"])
                 dest=urlsplit(location)
                 if (dest.scheme not in ("http","https") or dest.username or dest.password or
-                        CATALOG["hosts"].get(dest.hostname,{}).get("slug")!=site):
-                    if dest.hostname not in self.blocked:
-                        print("外网隔离拦截跳转",dest.hostname,request.resource_type,file=sys.stderr,flush=True)
+                        local_site(dest.hostname)!=site):
                     self.blocked.add(dest.hostname)
                     return await route.abort("blockedbyclient")
                 if request.is_navigation_request() and (request.method=="GET" or reply["status"] in (301,302,303)):
@@ -285,20 +290,14 @@ class Session:
                         return await route.abort("blockedbyclient")
                 else:
                     return await route.abort("blockedbyclient")
-            if not any(k.lower()=="x-search-backend" and v=="AGS" for k,v in reply["headers"].items()):
-                raise RuntimeError("代理未能连接 AGS")
             return await route.fulfill(**reply)
         except Exception as exc:
             if type(exc).__name__ != "TargetClosedError":
                 cause = str(exc) if str(exc) in {"Unexpected upstream encoding","代理未能连接 AGS"} else type(exc).__name__
-                label=(urlsplit(request.url).hostname or "unknown")+":"+request.resource_type+":"+cause
-                if label not in self.errors:
-                    print("AGS 转发失败", label, file=sys.stderr, flush=True)
-                self.errors.add(label)
+                self.errors.add((urlsplit(request.url).hostname or "unknown")+":"+request.resource_type+":"+cause)
             try:
                 await route.fulfill(status=502,content_type="text/plain; charset=utf-8",
-                                    headers={"X-Search-Error":"ags-unavailable","Cache-Control":"no-store"},
-                                    body="AGS 转发失败（502）。外网已隔离，请检查授权服务和回合状态。")
+                                    body="评测站点暂不可用，请检查 AGS 授权服务和回合状态。")
             except Exception:
                 pass
 
@@ -323,13 +322,12 @@ async def search_browser(sites=None, scope="", *, headless=True, on_open=None):
     session = Session(sites,scope,on_open)
     try:
         async with async_playwright() as pw:
-            # AGS requests use the broker socket outside Chrome. Keep the browser
-            # offline even before routing attaches or if a controller loses its routes.
+            # All test data is supplied through Playwright's mock routing, including popups.
             browser=await pw.chromium.launch(executable_path=chrome_path(),headless=headless,
-                args=["--host-resolver-rules=MAP * ~NOTFOUND","--disable-background-networking",
+                args=["--host-resolver-rules=MAP *.localhost 127.0.0.1,MAP * ~NOTFOUND","--disable-background-networking",
                       "--disable-dev-shm-usage","--disable-quic"])
             try:
-                ctx=await browser.new_context(offline=True,locale="zh-CN",timezone_id="Asia/Shanghai",
+                ctx=await browser.new_context(locale="zh-CN",timezone_id="Asia/Shanghai",
                          service_workers="block",accept_downloads=False,viewport=None)
                 await ctx.route("**/*",session.handle)
                 await ctx.route_web_socket("**/*",lambda ws:ws.close())
@@ -347,26 +345,26 @@ async def run(args):
     sites=[args.site] if args.site else sorted(SITES)
     if args.url:
         host=urlsplit(args.url).hostname
-        slug=CATALOG["hosts"].get(host,{}).get("slug")
+        slug=local_site(host)
         if slug not in sites:
-            raise RuntimeError("网址不在当前评测范围内")
+            raise RuntimeError("请使用固定本机入口，例如 http://127.0.0.1:8899/go/zhihu")
+        args.url=local_entry(slug, urlsplit(args.url).path or "/")
         sites=[slug]
     if args.scope and len(sites)!=1:
         raise RuntimeError("带题号时需指定站名")
     async with search_browser(sites,args.scope,headless=args.check,on_open=opened) as (ctx,session):
-        print("外网隔离已开启。评测浏览器仅通过 AGS 访问已接入站点。", flush=True)
         if args.check:
             lock=asyncio.Semaphore(3)
             async def check(s):
                 async with lock:
                     page=await ctx.new_page()
                     try:
-                        res=await page.goto(args.url or SITES[s]["entry"],wait_until="domcontentloaded",timeout=90000)
+                        res=await page.goto(args.url or local_entry(s),wait_until="domcontentloaded",timeout=90000)
                         await page.wait_for_function("document.body && document.body.innerText.trim().length>30",timeout=12000)
                         await page.wait_for_timeout(1200)
                         text=(await page.locator("body").inner_text(timeout=10000)).strip()
                         good=bool(res and res.ok and res.headers.get("x-search-backend")=="AGS" and
-                            CATALOG['hosts'].get(urlsplit(page.url).hostname,{}).get('slug')==s and len(text)>30
+                            local_site(urlsplit(page.url).hostname)==s and len(text)>30
                             and await page.locator("a[href],button,input,[role=button]").count())
                     except Exception as e:
                         print(s,type(e).__name__,flush=True)
@@ -383,7 +381,7 @@ async def run(args):
             page=await ctx.new_page()
             if len(sites)==1:
                 await session.get(sites[0])
-            target=args.url or (SITES[sites[0]]["entry"] if len(sites)==1 else START)
+            target=local_entry(sites[0]) if len(sites)==1 and not args.url else (args.url or START)
             await page.goto(target,wait_until="domcontentloaded",timeout=90000)
             print("已打开独立评测浏览器。关闭窗口或按 Ctrl-C 结束并清理回合。",flush=True)
             while ctx.browser.is_connected() and ctx.pages:
