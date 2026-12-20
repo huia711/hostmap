@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20 20:03:08",
+ "built": "2026-12-20 20:16:12",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -114,7 +114,7 @@
    "cookie_prefixes": [
     "pkulaw"
    ],
-   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pkulaw"
@@ -1072,7 +1072,7 @@
    "cookie_prefixes": [
     "pkulaw"
    ],
-   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1408,7 +1408,7 @@
    "cookie_prefixes": [
     "pkulaw"
    ],
-   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pkulaw"
@@ -1619,7 +1619,7 @@
    "cookie_prefixes": [
     "pkulaw"
    ],
-   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pkulaw"
@@ -2103,7 +2103,7 @@
    "cookie_prefixes": [
     "pkulaw"
    ],
-   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pkulaw"
@@ -2568,7 +2568,7 @@
   "pkulaw": {
    "entry": "https://www.pkulaw.com/",
    "episode_cookie": "pkulaw_episode",
-   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.pkulaw.com",
     "pkulaw.com",
@@ -2577,7 +2577,7 @@
     "login.pkulaw.com"
    ],
    "name": "北大法宝",
-   "url": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888/"
   },
   "scs": {
    "entry": "https://www.scs.gov.cn/pp/gkweb/core/web/ui/business/home/gkhome.html",
