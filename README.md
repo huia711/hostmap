@@ -2,7 +2,7 @@
 
 ## Search 原网址访问
 
-在已授权的 Mac 或 Linux 评测机上运行。需要 Python 3.10 或更高版本。
+在已授权的 Mac 或 Linux 评测机上运行。需要 Python 3.10 或更高版本。浏览器只使用本机固定入口，不打开原始公网域名。
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/huia711/hostmap/main/install.sh | sh -s ags-auto
@@ -10,7 +10,7 @@ curl -fsSL https://raw.githubusercontent.com/huia711/hostmap/main/install.sh | s
 
 评测浏览器默认断开外网。未接入的域名会被拦截，转发异常时显示 502，不会改连真实站点。隔离只作用于当前评测浏览器，另行启动的普通浏览器不在此范围。
 
-使用弹出的独立浏览器，从列表选择站点或输入原网址。此浏览器只连接测试环境。普通 Chrome 的访问方式不变。
+使用弹出的独立浏览器，从列表选择站点。入口统一是 ，页面和新标签也只走本机固定入口。浏览器不会访问原始公网域名，因此不会撞到真实站点验证码、403 或登录墙。
 每站第一次打开时自动申请回合。评测完成后关闭窗口，自动清理回合。
 无需 root、手填 Token、修改 hosts 或安装系统证书。未接入授权服务的机器会在启动前停止，请由评测平台管理员配置该账号。
 
