@@ -61,6 +61,14 @@ PY_CHECK
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")"
+# Nexus Alpine shells need the Nix C++ runtime and Node path for Playwright.
+if [ -x /nix/runtime/nix-env/bin/node ]; then
+  export PLAYWRIGHT_NODEJS_PATH=/nix/runtime/nix-env/bin/node
+  [ -f /nix/runtime/nix-env/etc/fonts/fonts.conf ] && export FONTCONFIG_FILE=/nix/runtime/nix-env/etc/fonts/fonts.conf
+  for d in /nix/store/*-gcc-*-lib/lib; do
+    if [ -f "$d/libstdc++.so.6" ]; then export LD_LIBRARY_PATH="$d${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"; break; fi
+  done
+fi
 if [ "$(uname)" = Linux ] && [ -z "${DISPLAY:-}" ] && [ -z "${WAYLAND_DISPLAY:-}" ]; then
   exec ./venv/bin/python -I ./ags_browser.py --check "$@"
 fi
