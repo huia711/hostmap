@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20 20:00:05",
+ "built": "2026-12-20 20:03:08",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -1132,7 +1132,7 @@
    "cookie_prefixes": [
     "manmanbuy"
    ],
-   "gw": "http://nexus-a8fd7c1421fe40ea9c73b7dac7866e94.42711.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-b5acf3bd8950458091e3166278b0586a.43903.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "manmanbuy"
@@ -2066,7 +2066,7 @@
    "cookie_prefixes": [
     "manmanbuy"
    ],
-   "gw": "http://nexus-a8fd7c1421fe40ea9c73b7dac7866e94.42711.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-b5acf3bd8950458091e3166278b0586a.43903.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "manmanbuy"
@@ -2526,13 +2526,13 @@
   "manmanbuy": {
    "entry": "https://www.manmanbuy.com/",
    "episode_cookie": "manmanbuy_episode",
-   "gw": "http://nexus-a8fd7c1421fe40ea9c73b7dac7866e94.42711.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-b5acf3bd8950458091e3166278b0586a.43903.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "manmanbuy.com",
     "www.manmanbuy.com"
    ],
    "name": "慢慢买",
-   "url": "http://nexus-a8fd7c1421fe40ea9c73b7dac7866e94.42711.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-b5acf3bd8950458091e3166278b0586a.43903.hyrl-sandbox.prod.woa.com:18888/"
   },
   "offcn": {
    "entry": "https://offcn.com/gj/2027/psearch.html",
