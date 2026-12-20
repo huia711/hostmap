@@ -26,14 +26,35 @@ PORT = 8899
 
 def local_entry(site, path="/"):
     path = path if path.startswith("/") else "/" + path
-    return f"http://{site}.localhost:{PORT}{path}"
+    return f"http://127.0.0.1:{PORT}/go/{site}{path}"
 
-def local_site(host):
-    if host and host.endswith(".localhost"):
-        slug=host[:-len(".localhost")]
-        if slug in SITES:
-            return slug
+def local_site(url, referer=""):
+    for raw in (url, referer):
+        try:
+            u = urlsplit(raw)
+        except ValueError:
+            continue
+        if u.hostname == "127.0.0.1" and u.port == PORT:
+            head, _, _ = u.path.partition("/")
+            parts = u.path.split("/")
+            if len(parts) >= 3 and parts[1] == "go" and parts[2] in SITES:
+                return parts[2]
     return None
+
+def site_path(url, site, referer=""):
+    u = urlsplit(url)
+    parts = u.path.split("/")
+    if len(parts) >= 3 and parts[1] == "go" and parts[2] == site:
+        path = "/" + "/".join(parts[3:])
+        return (path if path != "/" else "/") + (("?" + u.query) if u.query else "")
+    return (u.path or "/") + (("?" + u.query) if u.query else "")
+
+def source_origin(site):
+    return urlsplit(SITES[site]["entry"]).hostname
+
+def local_origin(site):
+    return f"http://127.0.0.1:{PORT}/go/{site}"
+
 PRIVATE = Path.home()/".config"/"ags-search"
 NO_PROVIDER = "此账号没有可用的 AGS 授权服务。请在已接入的评测机上运行。"
 SKIP = {"connection","host","transfer-encoding","content-length","proxy-connection",
@@ -81,12 +102,12 @@ def redirect_page(target, reply):
         html.escape(target,quote=True)+'">'))
 
 
-def exchange(address, method, url, headers, body):
+def exchange(address, method, url, headers, body, site, referer=""):
     conn = SiteHTTP(address)
     try:
         req = {k:v for k,v in headers.items() if k.lower() not in SKIP}
-        req["Host"] = f"{url.hostname}:{PORT}"
-        path = (url.path or "/") + ("?"+url.query if url.query else "")
+        req["Host"] = source_origin(site)
+        path = site_path(url, site, referer)
         conn.request(method, path, body, req)
         res = conn.getresponse()
         if res.getheader("x-search-backend") != "AGS":
@@ -103,6 +124,17 @@ def exchange(address, method, url, headers, body):
         data = res.read()
         if res.getheader("Content-Encoding","identity").lower() != "identity":
             raise RuntimeError("Unexpected upstream encoding")
+        origin = source_origin(site)
+        local = local_origin(site)
+        if "location" in out:
+            loc = out["location"]
+            parsed = urlsplit(urljoin("https://" + origin, loc))
+            if parsed.hostname in (origin, site + ".localhost"):
+                out["location"] = local + (parsed.path or "/") + (("?" + parsed.query) if parsed.query else "") + (("#" + parsed.fragment) if parsed.fragment else "")
+        ctype = out.get("content-type", "").lower()
+        if ctype.startswith(("text/", "application/json", "application/javascript", "image/svg")):
+            for old_origin in ("https://" + origin, "http://" + origin, "//" + origin):
+                data = data.replace(old_origin.encode(), local.encode())
         return dict(status=res.status, headers=out, body=data)
     finally:
         conn.close()
@@ -152,7 +184,7 @@ class Round:
 
 def home_page(sites):
     links = "".join(f'<a href="{html.escape(local_entry(s))}"><b>{html.escape(s)}</b>'
-                    f'<small>{html.escape(local_entry(s).split("//",1)[1])}</small></a>' for s in sites)
+                    f'<small>{html.escape(local_entry(s))}</small></a>' for s in sites)
     return """<!DOCTYPE html><html lang=zh-CN><meta charset=utf-8><title>Search · 评测浏览器</title>
 <style>body{font:16px/1.55 system-ui;background:#f5f7fa;color:#203042;margin:5vh auto;padding:0 5%;max-width:1060px}
 h1{font-size:25px;margin:0}p,small{color:#56697c}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:10px}
@@ -176,7 +208,7 @@ def initial_link(history, sites):
         if (parsed.scheme not in ("http", "https") or parsed.username is not None
                 or parsed.password is not None
                 or parsed.port not in (None, 443 if parsed.scheme == "https" else 80)
-                or local_site(parsed.hostname) not in sites):
+                or local_site(target) not in sites):
             return None
     except ValueError:
         return None
@@ -265,15 +297,15 @@ class Session:
                                "<body style='font:16px system-ui;color:#356176;margin:12vh 10%'>"
                                "正在连接评测站点 " + html.escape(host) + "…</body>")
                     return await route.fulfill(status=200,content_type="text/html; charset=utf-8",body=message)
-            site=local_site(url.hostname)
-            if (site not in self.sites or url.scheme not in ("http","https") or url.username or url.password
-                    or url.port not in (None,443 if url.scheme=="https" else 80)):
+            referer = (await request.all_headers()).get("referer", "")
+            site=local_site(request.url, referer)
+            if (site not in self.sites or url.hostname != "127.0.0.1" or url.port != PORT or url.username or url.password):
                 self.blocked.add(url.hostname)
                 return await route.abort("blockedbyclient")
             session=await self.get(site)
             async with self.limit:
                 reply = await asyncio.to_thread(exchange,session.address,request.method,url,
-                                                await request.all_headers(),request.post_data_buffer)
+                                                await request.all_headers(),request.post_data_buffer,site,referer)
             if reply["status"] in (301,302,303,307,308) and reply["headers"].get("location"):
                 location=urljoin(request.url,reply["headers"]["location"])
                 dest=urlsplit(location)
@@ -285,7 +317,7 @@ class Session:
                     reply=redirect_page(location,reply)
                 elif request.method in ("GET","HEAD") and dest.hostname==url.hostname:
                     reply=await asyncio.to_thread(exchange,session.address,request.method,dest,
-                                                  await request.all_headers(),None)
+                                                  await request.all_headers(),None,site,referer)
                     if reply["status"] in (301,302,303,307,308):
                         return await route.abort("blockedbyclient")
                 else:
@@ -344,11 +376,10 @@ async def run(args):
         print(f"{site}  {ep}" if not args.check else f"{site} 已开题",flush=True)
     sites=[args.site] if args.site else sorted(SITES)
     if args.url:
-        host=urlsplit(args.url).hostname
-        slug=local_site(host)
+        slug=local_site(args.url)
         if slug not in sites:
             raise RuntimeError("请使用固定本机入口，例如 http://127.0.0.1:8899/go/zhihu")
-        args.url=local_entry(slug, urlsplit(args.url).path or "/")
+        args.url=args.url
         sites=[slug]
     if args.scope and len(sites)!=1:
         raise RuntimeError("带题号时需指定站名")
