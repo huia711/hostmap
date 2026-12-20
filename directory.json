@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20 10:34:39",
+ "built": "2026-12-20 10:42:44",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -1330,7 +1330,7 @@
     "googlepatents-archive100",
     "googlepatents_archive100"
    ],
-   "gw": "http://nexus-cc8cf12dde0b474b96ec74323f23d142.44263.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-bf32dff871fd4578b2c66f9029198a6b.46315.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "googlepatents-archive100"
@@ -2431,12 +2431,12 @@
   "googlepatents-archive100": {
    "entry": "https://patents.google.com/",
    "episode_cookie": "googlepatents-archive100_episode",
-   "gw": "http://nexus-cc8cf12dde0b474b96ec74323f23d142.44263.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-bf32dff871fd4578b2c66f9029198a6b.46315.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "patents.google.com"
    ],
    "name": "Google Patents",
-   "url": "http://nexus-cc8cf12dde0b474b96ec74323f23d142.44263.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-bf32dff871fd4578b2c66f9029198a6b.46315.hyrl-sandbox.prod.woa.com:18888/"
   },
   "jd": {
    "entry": "https://www.jd.com/",
