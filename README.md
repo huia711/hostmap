@@ -2,7 +2,7 @@
 
 ## Search 原网址访问
 
-在已授权的 Mac 或 Linux 评测机上运行。需要 Python 3.10 或更高版本。浏览器只使用本机固定入口，不打开原始公网域名。
+在已授权的 Mac 或 Linux 评测机上运行。需要 Python 3.10 或更高版本。浏览器只使用本机固定入口，不打开原始公网域名。浏览器只使用本机固定入口，不打开原始公网域名。
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/huia711/hostmap/main/install.sh | sh -s ags-auto
