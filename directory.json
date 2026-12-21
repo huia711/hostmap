@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21 07:44:58",
+ "built": "2026-12-21 15:16:53",
  "hosts": {
   "about.gitlab.com": {
    "cookie_prefixes": [
@@ -114,7 +114,7 @@
    "cookie_prefixes": [
     "pkulaw"
    ],
-   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pkulaw"
@@ -477,7 +477,7 @@
    "cookie_prefixes": [
     "douyin"
    ],
-   "gw": "http://nexus-b62bd319a90e41c3ba58a0fcd82cc0c2.44127.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3336bb7ff87c49f99a2c8d51492e0f09.32803.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douyin"
@@ -1072,7 +1072,7 @@
    "cookie_prefixes": [
     "pkulaw"
    ],
-   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [
     [
@@ -1408,7 +1408,7 @@
    "cookie_prefixes": [
     "pkulaw"
    ],
-   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pkulaw"
@@ -1619,7 +1619,7 @@
    "cookie_prefixes": [
     "pkulaw"
    ],
-   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pkulaw"
@@ -1702,7 +1702,7 @@
    "cookie_prefixes": [
     "tianyancha"
    ],
-   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-dcfe34c44f724b43b6c0238aaf316ff6.41637.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "tianyancha"
@@ -1988,7 +1988,7 @@
    "cookie_prefixes": [
     "douyin"
    ],
-   "gw": "http://nexus-b62bd319a90e41c3ba58a0fcd82cc0c2.44127.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3336bb7ff87c49f99a2c8d51492e0f09.32803.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "douyin"
@@ -2103,7 +2103,7 @@
    "cookie_prefixes": [
     "pkulaw"
    ],
-   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "pkulaw"
@@ -2130,7 +2130,7 @@
    "cookie_prefixes": [
     "tianyancha"
    ],
-   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-dcfe34c44f724b43b6c0238aaf316ff6.41637.hyrl-sandbox.prod.woa.com:18888",
    "prefix": "",
    "rewrites": [],
    "slug": "tianyancha"
@@ -2396,13 +2396,13 @@
   "douyin": {
    "entry": "https://www.douyin.com/",
    "episode_cookie": "douyin_episode",
-   "gw": "http://nexus-b62bd319a90e41c3ba58a0fcd82cc0c2.44127.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-3336bb7ff87c49f99a2c8d51492e0f09.32803.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.douyin.com",
     "douyin.com"
    ],
    "name": "抖音",
-   "url": "http://nexus-b62bd319a90e41c3ba58a0fcd82cc0c2.44127.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-3336bb7ff87c49f99a2c8d51492e0f09.32803.hyrl-sandbox.prod.woa.com:18888/"
   },
   "flk-archive": {
    "entry": "https://flk.npc.gov.cn/index",
@@ -2568,7 +2568,7 @@
   "pkulaw": {
    "entry": "https://www.pkulaw.com/",
    "episode_cookie": "pkulaw_episode",
-   "gw": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.pkulaw.com",
     "pkulaw.com",
@@ -2577,7 +2577,7 @@
     "login.pkulaw.com"
    ],
    "name": "北大法宝",
-   "url": "http://nexus-d69ef9cac62041bcbcbfbb75ed7bdd1a.36471.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888/"
   },
   "scs": {
    "entry": "https://www.scs.gov.cn/pp/gkweb/core/web/ui/business/home/gkhome.html",
@@ -2622,13 +2622,13 @@
   "tianyancha": {
    "entry": "https://www.tianyancha.com/",
    "episode_cookie": "tianyancha_episode",
-   "gw": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888",
+   "gw": "http://nexus-dcfe34c44f724b43b6c0238aaf316ff6.41637.hyrl-sandbox.prod.woa.com:18888",
    "hosts": [
     "www.tianyancha.com",
     "tianyancha.com"
    ],
    "name": "天眼查",
-   "url": "http://nexus-dd28ae30690342d0aa992203b0e8830b.42243.hyrl-sandbox.prod.woa.com:18888/"
+   "url": "http://nexus-dcfe34c44f724b43b6c0238aaf316ff6.41637.hyrl-sandbox.prod.woa.com:18888/"
   },
   "weibo": {
    "entry": "https://www.weibo.com/",
